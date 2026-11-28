@@ -1,0 +1,230 @@
+{
+  "files": [
+    {
+      "id": "hi_rohit_01_neutral_baseline",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/01_neutral_baseline.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/01_neutral_baseline.wav"
+    },
+    {
+      "id": "hi_rohit_02_natural_conversational",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/02_natural_conversational.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/02_natural_conversational.wav"
+    },
+    {
+      "id": "hi_rohit_03_curious_inquisitive",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/03_curious_inquisitive.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/03_curious_inquisitive.wav"
+    },
+    {
+      "id": "hi_rohit_04_energetic_engaging",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/04_energetic_engaging.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/04_energetic_engaging.wav"
+    },
+    {
+      "id": "hi_rohit_05_cinematic_suspenseful",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/05_cinematic_suspenseful.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/05_cinematic_suspenseful.wav"
+    },
+    {
+      "id": "hi_rohit_06_expressive_storytelling",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/06_expressive_storytelling.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/06_expressive_storytelling.wav"
+    },
+    {
+      "id": "hi_divya_01_neutral_baseline",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/01_neutral_baseline.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/01_neutral_baseline.wav"
+    },
+    {
+      "id": "hi_divya_02_natural_conversational",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/02_natural_conversational.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/02_natural_conversational.wav"
+    },
+    {
+      "id": "hi_divya_03_curious_inquisitive",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/03_curious_inquisitive.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/03_curious_inquisitive.wav"
+    },
+    {
+      "id": "hi_divya_04_energetic_engaging",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/04_energetic_engaging.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/04_energetic_engaging.wav"
+    },
+    {
+      "id": "hi_divya_05_cinematic_suspenseful",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/05_cinematic_suspenseful.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/05_cinematic_suspenseful.wav"
+    },
+    {
+      "id": "hi_divya_06_expressive_storytelling",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/06_expressive_storytelling.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/06_expressive_storytelling.wav"
+    },
+    {
+      "id": "bn_arjun_01_neutral_baseline",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/01_neutral_baseline.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/01_neutral_baseline.wav"
+    },
+    {
+      "id": "bn_arjun_02_natural_conversational",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/02_natural_conversational.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/02_natural_conversational.wav"
+    },
+    {
+      "id": "bn_arjun_03_curious_inquisitive",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/03_curious_inquisitive.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/03_curious_inquisitive.wav"
+    },
+    {
+      "id": "bn_arjun_04_energetic_engaging",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/04_energetic_engaging.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/04_energetic_engaging.wav"
+    },
+    {
+      "id": "bn_arjun_05_cinematic_suspenseful",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/05_cinematic_suspenseful.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/05_cinematic_suspenseful.wav"
+    },
+    {
+      "id": "bn_arjun_06_expressive_storytelling",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/06_expressive_storytelling.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/06_expressive_storytelling.wav"
+    },
+    {
+      "id": "bn_aditi_01_neutral_baseline",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/01_neutral_baseline.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/01_neutral_baseline.wav"
+    },
+    {
+      "id": "bn_aditi_02_natural_conversational",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/02_natural_conversational.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/02_natural_conversational.wav"
+    },
+    {
+      "id": "bn_aditi_03_curious_inquisitive",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/03_curious_inquisitive.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/03_curious_inquisitive.wav"
+    },
+    {
+      "id": "bn_aditi_04_energetic_engaging",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/04_energetic_engaging.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/04_energetic_engaging.wav"
+    },
+    {
+      "id": "bn_aditi_05_cinematic_suspenseful",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/05_cinematic_suspenseful.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/05_cinematic_suspenseful.wav"
+    },
+    {
+      "id": "bn_aditi_06_expressive_storytelling",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/06_expressive_storytelling.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/06_expressive_storytelling.wav"
+    },
+    {
+      "id": "hi_rohit_continuous",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_continuous.wav",
+      "norm_only": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_continuous_norm_only.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_continuous.wav"
+    },
+    {
+      "id": "hi_rohit_beat_directed",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_beat_directed.wav",
+      "norm_only": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_beat_directed_norm_only.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_beat_directed.wav"
+    },
+    {
+      "id": "bn_arjun_continuous",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_continuous.wav",
+      "norm_only": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_continuous_norm_only.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_continuous.wav"
+    },
+    {
+      "id": "bn_arjun_beat_directed",
+      "raw": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_beat_directed.wav",
+      "norm_only": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_beat_directed_norm_only.wav",
+      "processed": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_beat_directed.wav"
+    }
+  ],
+  "ab_groups": [
+    {
+      "id": "ab_hi_rohit_6styles",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_hi_rohit_6styles.wav",
+      "inputs": [
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/01_neutral_baseline.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/02_natural_conversational.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/03_curious_inquisitive.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/04_energetic_engaging.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/05_cinematic_suspenseful.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/06_expressive_storytelling.wav"
+      ]
+    },
+    {
+      "id": "ab_hi_divya_6styles",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_hi_divya_6styles.wav",
+      "inputs": [
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/01_neutral_baseline.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/02_natural_conversational.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/03_curious_inquisitive.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/04_energetic_engaging.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/05_cinematic_suspenseful.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/06_expressive_storytelling.wav"
+      ]
+    },
+    {
+      "id": "ab_bn_arjun_6styles",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_bn_arjun_6styles.wav",
+      "inputs": [
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/01_neutral_baseline.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/02_natural_conversational.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/03_curious_inquisitive.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/04_energetic_engaging.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/05_cinematic_suspenseful.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/06_expressive_storytelling.wav"
+      ]
+    },
+    {
+      "id": "ab_bn_aditi_6styles",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_bn_aditi_6styles.wav",
+      "inputs": [
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/01_neutral_baseline.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/02_natural_conversational.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/03_curious_inquisitive.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/04_energetic_engaging.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/05_cinematic_suspenseful.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/06_expressive_storytelling.wav"
+      ]
+    },
+    {
+      "id": "ab_hi_continuous_vs_beat_directed",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_hi_continuous_vs_beat_directed.wav",
+      "inputs": [
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_continuous.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_beat_directed.wav"
+      ]
+    },
+    {
+      "id": "ab_bn_continuous_vs_beat_directed",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_bn_continuous_vs_beat_directed.wav",
+      "inputs": [
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_continuous.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_beat_directed.wav"
+      ]
+    },
+    {
+      "id": "ab_raw_norm_vs_postprocessed_hi_rohit",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_raw_norm_vs_postprocessed_hi_rohit.wav",
+      "inputs": [
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_beat_directed_norm_only.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_beat_directed.wav"
+      ]
+    },
+    {
+      "id": "ab_raw_norm_vs_postprocessed_bn_arjun",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_raw_norm_vs_postprocessed_bn_arjun.wav",
+      "inputs": [
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_beat_directed_norm_only.wav",
+        "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_beat_directed.wav"
+      ]
+    }
+  ]
+}

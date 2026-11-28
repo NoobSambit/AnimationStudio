@@ -1,0 +1,998 @@
+{
+  "files": [
+    {
+      "id": "hi_rohit_01_neutral_baseline",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/01_neutral_baseline.wav",
+      "raw_metrics": {
+        "duration_sec": 5.817,
+        "sample_rate": 44100,
+        "rms_mean": 0.05032,
+        "rms_cv": 1.13,
+        "f0_median_hz": 140.9,
+        "f0_iqr_hz": 36.2,
+        "f0_std_hz": 27.0,
+        "integrated_lufs": -22.2,
+        "lra_lu": 1.3,
+        "true_peak_dbfs": -4.1
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/01_neutral_baseline.wav",
+      "processed_metrics": {
+        "duration_sec": 5.058,
+        "sample_rate": 44100,
+        "rms_mean": 0.12503,
+        "rms_cv": 0.824,
+        "f0_median_hz": 142.6,
+        "f0_iqr_hz": 35.9,
+        "f0_std_hz": 20.2,
+        "integrated_lufs": -16.4,
+        "lra_lu": 0.7,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_rohit_02_natural_conversational",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/02_natural_conversational.wav",
+      "raw_metrics": {
+        "duration_sec": 6.885,
+        "sample_rate": 44100,
+        "rms_mean": 0.03796,
+        "rms_cv": 1.154,
+        "f0_median_hz": 140.1,
+        "f0_iqr_hz": 75.8,
+        "f0_std_hz": 70.0,
+        "integrated_lufs": -24.2,
+        "lra_lu": 1.2,
+        "true_peak_dbfs": -6.0
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/02_natural_conversational.wav",
+      "processed_metrics": {
+        "duration_sec": 5.361,
+        "sample_rate": 44100,
+        "rms_mean": 0.12624,
+        "rms_cv": 0.809,
+        "f0_median_hz": 146.8,
+        "f0_iqr_hz": 72.2,
+        "f0_std_hz": 46.0,
+        "integrated_lufs": -16.1,
+        "lra_lu": 1.2,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_rohit_03_curious_inquisitive",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/03_curious_inquisitive.wav",
+      "raw_metrics": {
+        "duration_sec": 5.259,
+        "sample_rate": 44100,
+        "rms_mean": 0.0648,
+        "rms_cv": 1.088,
+        "f0_median_hz": 155.5,
+        "f0_iqr_hz": 64.6,
+        "f0_std_hz": 41.3,
+        "integrated_lufs": -19.9,
+        "lra_lu": 1.8,
+        "true_peak_dbfs": -1.3
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/03_curious_inquisitive.wav",
+      "processed_metrics": {
+        "duration_sec": 4.449,
+        "sample_rate": 44100,
+        "rms_mean": 0.1299,
+        "rms_cv": 0.756,
+        "f0_median_hz": 161.9,
+        "f0_iqr_hz": 56.5,
+        "f0_std_hz": 33.0,
+        "integrated_lufs": -16.1,
+        "lra_lu": 1.2,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_rohit_04_energetic_engaging",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/04_energetic_engaging.wav",
+      "raw_metrics": {
+        "duration_sec": 5.259,
+        "sample_rate": 44100,
+        "rms_mean": 0.08687,
+        "rms_cv": 0.952,
+        "f0_median_hz": 154.2,
+        "f0_iqr_hz": 53.1,
+        "f0_std_hz": 34.2,
+        "integrated_lufs": -18.2,
+        "lra_lu": 1.1,
+        "true_peak_dbfs": -0.4
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/04_energetic_engaging.wav",
+      "processed_metrics": {
+        "duration_sec": 4.577,
+        "sample_rate": 44100,
+        "rms_mean": 0.13638,
+        "rms_cv": 0.703,
+        "f0_median_hz": 156.4,
+        "f0_iqr_hz": 47.2,
+        "f0_std_hz": 31.2,
+        "integrated_lufs": -16.0,
+        "lra_lu": 0.9,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_rohit_05_cinematic_suspenseful",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/05_cinematic_suspenseful.wav",
+      "raw_metrics": {
+        "duration_sec": 5.468,
+        "sample_rate": 44100,
+        "rms_mean": 0.05856,
+        "rms_cv": 0.985,
+        "f0_median_hz": 122.0,
+        "f0_iqr_hz": 35.1,
+        "f0_std_hz": 24.9,
+        "integrated_lufs": -21.8,
+        "lra_lu": 1.1,
+        "true_peak_dbfs": -5.0
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/05_cinematic_suspenseful.wav",
+      "processed_metrics": {
+        "duration_sec": 4.774,
+        "sample_rate": 44100,
+        "rms_mean": 0.13359,
+        "rms_cv": 0.759,
+        "f0_median_hz": 124.1,
+        "f0_iqr_hz": 34.9,
+        "f0_std_hz": 22.6,
+        "integrated_lufs": -16.1,
+        "lra_lu": 1.3,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_rohit_06_expressive_storytelling",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/rohit/06_expressive_storytelling.wav",
+      "raw_metrics": {
+        "duration_sec": 5.654,
+        "sample_rate": 44100,
+        "rms_mean": 0.06804,
+        "rms_cv": 1.108,
+        "f0_median_hz": 144.2,
+        "f0_iqr_hz": 51.8,
+        "f0_std_hz": 33.1,
+        "integrated_lufs": -19.6,
+        "lra_lu": 1.2,
+        "true_peak_dbfs": -0.0
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/rohit/06_expressive_storytelling.wav",
+      "processed_metrics": {
+        "duration_sec": 4.932,
+        "sample_rate": 44100,
+        "rms_mean": 0.12611,
+        "rms_cv": 0.823,
+        "f0_median_hz": 146.3,
+        "f0_iqr_hz": 48.8,
+        "f0_std_hz": 33.1,
+        "integrated_lufs": -16.0,
+        "lra_lu": 1.4,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_divya_01_neutral_baseline",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/01_neutral_baseline.wav",
+      "raw_metrics": {
+        "duration_sec": 5.898,
+        "sample_rate": 44100,
+        "rms_mean": 0.00965,
+        "rms_cv": 1.153,
+        "f0_median_hz": 181.2,
+        "f0_iqr_hz": 142.5,
+        "f0_std_hz": 113.3,
+        "integrated_lufs": -36.1,
+        "lra_lu": 1.7,
+        "true_peak_dbfs": -19.8
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/01_neutral_baseline.wav",
+      "processed_metrics": {
+        "duration_sec": 4.204,
+        "sample_rate": 44100,
+        "rms_mean": 0.13226,
+        "rms_cv": 0.843,
+        "f0_median_hz": 160.0,
+        "f0_iqr_hz": 46.4,
+        "f0_std_hz": 30.1,
+        "integrated_lufs": -15.8,
+        "lra_lu": 1.2,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_divya_02_natural_conversational",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/02_natural_conversational.wav",
+      "raw_metrics": {
+        "duration_sec": 10.356,
+        "sample_rate": 44100,
+        "rms_mean": 0.00792,
+        "rms_cv": 1.882,
+        "f0_median_hz": 419.9,
+        "f0_iqr_hz": 181.5,
+        "f0_std_hz": 104.5,
+        "integrated_lufs": -32.2,
+        "lra_lu": 7.6,
+        "true_peak_dbfs": -10.4
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/02_natural_conversational.wav",
+      "processed_metrics": {
+        "duration_sec": 4.49,
+        "sample_rate": 44100,
+        "rms_mean": 0.11332,
+        "rms_cv": 0.961,
+        "f0_median_hz": 229.0,
+        "f0_iqr_hz": 78.6,
+        "f0_std_hz": 53.7,
+        "integrated_lufs": -16.2,
+        "lra_lu": 1.1,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_divya_03_curious_inquisitive",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/03_curious_inquisitive.wav",
+      "raw_metrics": {
+        "duration_sec": 5.817,
+        "sample_rate": 44100,
+        "rms_mean": 0.02367,
+        "rms_cv": 1.237,
+        "f0_median_hz": 225.0,
+        "f0_iqr_hz": 102.7,
+        "f0_std_hz": 57.2,
+        "integrated_lufs": -27.7,
+        "lra_lu": 2.0,
+        "true_peak_dbfs": -10.7
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/03_curious_inquisitive.wav",
+      "processed_metrics": {
+        "duration_sec": 4.399,
+        "sample_rate": 44100,
+        "rms_mean": 0.12173,
+        "rms_cv": 0.932,
+        "f0_median_hz": 217.4,
+        "f0_iqr_hz": 102.4,
+        "f0_std_hz": 57.3,
+        "integrated_lufs": -15.9,
+        "lra_lu": 2.0,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_divya_04_energetic_engaging",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/04_energetic_engaging.wav",
+      "raw_metrics": {
+        "duration_sec": 5.712,
+        "sample_rate": 44100,
+        "rms_mean": 0.02408,
+        "rms_cv": 1.16,
+        "f0_median_hz": 257.0,
+        "f0_iqr_hz": 54.3,
+        "f0_std_hz": 62.6,
+        "integrated_lufs": -27.8,
+        "lra_lu": 1.3,
+        "true_peak_dbfs": -10.9
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/04_energetic_engaging.wav",
+      "processed_metrics": {
+        "duration_sec": 4.148,
+        "sample_rate": 44100,
+        "rms_mean": 0.1296,
+        "rms_cv": 0.844,
+        "f0_median_hz": 252.6,
+        "f0_iqr_hz": 45.7,
+        "f0_std_hz": 44.2,
+        "integrated_lufs": -15.9,
+        "lra_lu": 0.9,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_divya_05_cinematic_suspenseful",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/05_cinematic_suspenseful.wav",
+      "raw_metrics": {
+        "duration_sec": 6.409,
+        "sample_rate": 44100,
+        "rms_mean": 0.01274,
+        "rms_cv": 1.204,
+        "f0_median_hz": 136.9,
+        "f0_iqr_hz": 59.4,
+        "f0_std_hz": 89.0,
+        "integrated_lufs": -33.5,
+        "lra_lu": 1.4,
+        "true_peak_dbfs": -14.6
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/05_cinematic_suspenseful.wav",
+      "processed_metrics": {
+        "duration_sec": 5.166,
+        "sample_rate": 44100,
+        "rms_mean": 0.10834,
+        "rms_cv": 0.982,
+        "f0_median_hz": 127.8,
+        "f0_iqr_hz": 42.0,
+        "f0_std_hz": 29.1,
+        "integrated_lufs": -16.4,
+        "lra_lu": 1.3,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_divya_06_expressive_storytelling",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/hi/divya/06_expressive_storytelling.wav",
+      "raw_metrics": {
+        "duration_sec": 5.05,
+        "sample_rate": 44100,
+        "rms_mean": 0.01198,
+        "rms_cv": 0.999,
+        "f0_median_hz": 148.0,
+        "f0_iqr_hz": 68.0,
+        "f0_std_hz": 74.3,
+        "integrated_lufs": -35.3,
+        "lra_lu": 1.2,
+        "true_peak_dbfs": -17.3
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/hi/divya/06_expressive_storytelling.wav",
+      "processed_metrics": {
+        "duration_sec": 4.285,
+        "sample_rate": 44100,
+        "rms_mean": 0.12151,
+        "rms_cv": 0.829,
+        "f0_median_hz": 146.8,
+        "f0_iqr_hz": 44.8,
+        "f0_std_hz": 33.0,
+        "integrated_lufs": -16.2,
+        "lra_lu": 1.1,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_arjun_01_neutral_baseline",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/01_neutral_baseline.wav",
+      "raw_metrics": {
+        "duration_sec": 5.05,
+        "sample_rate": 44100,
+        "rms_mean": 0.03068,
+        "rms_cv": 0.863,
+        "f0_median_hz": 145.1,
+        "f0_iqr_hz": 57.1,
+        "f0_std_hz": 36.2,
+        "integrated_lufs": -28.3,
+        "lra_lu": 1.3,
+        "true_peak_dbfs": -9.8
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/01_neutral_baseline.wav",
+      "processed_metrics": {
+        "duration_sec": 4.32,
+        "sample_rate": 44100,
+        "rms_mean": 0.13491,
+        "rms_cv": 0.759,
+        "f0_median_hz": 147.6,
+        "f0_iqr_hz": 47.1,
+        "f0_std_hz": 29.2,
+        "integrated_lufs": -16.0,
+        "lra_lu": 1.0,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_arjun_02_natural_conversational",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/02_natural_conversational.wav",
+      "raw_metrics": {
+        "duration_sec": 5.097,
+        "sample_rate": 44100,
+        "rms_mean": 0.01996,
+        "rms_cv": 1.102,
+        "f0_median_hz": 122.0,
+        "f0_iqr_hz": 80.6,
+        "f0_std_hz": 51.4,
+        "integrated_lufs": -30.3,
+        "lra_lu": 6.4,
+        "true_peak_dbfs": -8.7
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/02_natural_conversational.wav",
+      "processed_metrics": {
+        "duration_sec": 4.175,
+        "sample_rate": 44100,
+        "rms_mean": 0.11889,
+        "rms_cv": 0.83,
+        "f0_median_hz": 132.7,
+        "f0_iqr_hz": 70.3,
+        "f0_std_hz": 46.3,
+        "integrated_lufs": -16.8,
+        "lra_lu": 1.3,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_arjun_03_curious_inquisitive",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/03_curious_inquisitive.wav",
+      "raw_metrics": {
+        "duration_sec": 5.329,
+        "sample_rate": 44100,
+        "rms_mean": 0.03283,
+        "rms_cv": 1.031,
+        "f0_median_hz": 183.3,
+        "f0_iqr_hz": 60.4,
+        "f0_std_hz": 65.7,
+        "integrated_lufs": -26.8,
+        "lra_lu": 1.9,
+        "true_peak_dbfs": -6.6
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/03_curious_inquisitive.wav",
+      "processed_metrics": {
+        "duration_sec": 4.599,
+        "sample_rate": 44100,
+        "rms_mean": 0.13142,
+        "rms_cv": 0.815,
+        "f0_median_hz": 186.0,
+        "f0_iqr_hz": 52.0,
+        "f0_std_hz": 35.1,
+        "integrated_lufs": -15.9,
+        "lra_lu": 1.3,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_arjun_04_energetic_engaging",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/04_energetic_engaging.wav",
+      "raw_metrics": {
+        "duration_sec": 4.923,
+        "sample_rate": 44100,
+        "rms_mean": 0.02111,
+        "rms_cv": 0.888,
+        "f0_median_hz": 195.3,
+        "f0_iqr_hz": 68.6,
+        "f0_std_hz": 55.0,
+        "integrated_lufs": -31.1,
+        "lra_lu": 1.4,
+        "true_peak_dbfs": -13.1
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/04_energetic_engaging.wav",
+      "processed_metrics": {
+        "duration_sec": 4.166,
+        "sample_rate": 44100,
+        "rms_mean": 0.13364,
+        "rms_cv": 0.754,
+        "f0_median_hz": 205.2,
+        "f0_iqr_hz": 37.1,
+        "f0_std_hz": 30.3,
+        "integrated_lufs": -16.0,
+        "lra_lu": 1.1,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_arjun_05_cinematic_suspenseful",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/05_cinematic_suspenseful.wav",
+      "raw_metrics": {
+        "duration_sec": 6.397,
+        "sample_rate": 44100,
+        "rms_mean": 0.01841,
+        "rms_cv": 0.825,
+        "f0_median_hz": 109.3,
+        "f0_iqr_hz": 65.4,
+        "f0_std_hz": 35.0,
+        "integrated_lufs": -32.9,
+        "lra_lu": 2.5,
+        "true_peak_dbfs": -15.6
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/05_cinematic_suspenseful.wav",
+      "processed_metrics": {
+        "duration_sec": 5.801,
+        "sample_rate": 44100,
+        "rms_mean": 0.12455,
+        "rms_cv": 0.851,
+        "f0_median_hz": 124.8,
+        "f0_iqr_hz": 49.7,
+        "f0_std_hz": 29.6,
+        "integrated_lufs": -16.1,
+        "lra_lu": 2.1,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_arjun_06_expressive_storytelling",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/06_expressive_storytelling.wav",
+      "raw_metrics": {
+        "duration_sec": 6.177,
+        "sample_rate": 44100,
+        "rms_mean": 0.01744,
+        "rms_cv": 0.746,
+        "f0_median_hz": 118.5,
+        "f0_iqr_hz": 52.6,
+        "f0_std_hz": 36.2,
+        "integrated_lufs": -34.2,
+        "lra_lu": 1.6,
+        "true_peak_dbfs": -16.3
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/arjun/06_expressive_storytelling.wav",
+      "processed_metrics": {
+        "duration_sec": 5.47,
+        "sample_rate": 44100,
+        "rms_mean": 0.13169,
+        "rms_cv": 0.786,
+        "f0_median_hz": 130.0,
+        "f0_iqr_hz": 33.2,
+        "f0_std_hz": 28.2,
+        "integrated_lufs": -16.2,
+        "lra_lu": 1.4,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_aditi_01_neutral_baseline",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/01_neutral_baseline.wav",
+      "raw_metrics": {
+        "duration_sec": 7.605,
+        "sample_rate": 44100,
+        "rms_mean": 0.00724,
+        "rms_cv": 1.038,
+        "f0_median_hz": 222.5,
+        "f0_iqr_hz": 202.6,
+        "f0_std_hz": 93.1,
+        "integrated_lufs": -38.3,
+        "lra_lu": 2.5,
+        "true_peak_dbfs": -20.4
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/01_neutral_baseline.wav",
+      "processed_metrics": {
+        "duration_sec": 5.503,
+        "sample_rate": 44100,
+        "rms_mean": 0.12198,
+        "rms_cv": 0.807,
+        "f0_median_hz": 252.6,
+        "f0_iqr_hz": 63.1,
+        "f0_std_hz": 40.8,
+        "integrated_lufs": -16.0,
+        "lra_lu": 1.5,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_aditi_02_natural_conversational",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/02_natural_conversational.wav",
+      "raw_metrics": {
+        "duration_sec": 8.127,
+        "sample_rate": 44100,
+        "rms_mean": 0.00633,
+        "rms_cv": 1.212,
+        "f0_median_hz": 187.1,
+        "f0_iqr_hz": 202.6,
+        "f0_std_hz": 123.8,
+        "integrated_lufs": -38.2,
+        "lra_lu": 1.8,
+        "true_peak_dbfs": -21.3
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/02_natural_conversational.wav",
+      "processed_metrics": {
+        "duration_sec": 5.314,
+        "sample_rate": 44100,
+        "rms_mean": 0.11384,
+        "rms_cv": 0.901,
+        "f0_median_hz": 244.0,
+        "f0_iqr_hz": 144.9,
+        "f0_std_hz": 108.7,
+        "integrated_lufs": -15.9,
+        "lra_lu": 0.8,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_aditi_03_curious_inquisitive",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/03_curious_inquisitive.wav",
+      "raw_metrics": {
+        "duration_sec": 9.23,
+        "sample_rate": 44100,
+        "rms_mean": 0.00598,
+        "rms_cv": 1.252,
+        "f0_median_hz": 65.0,
+        "f0_iqr_hz": 238.0,
+        "f0_std_hz": 130.3,
+        "integrated_lufs": -38.2,
+        "lra_lu": 4.9,
+        "true_peak_dbfs": -21.1
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/03_curious_inquisitive.wav",
+      "processed_metrics": {
+        "duration_sec": 6.252,
+        "sample_rate": 44100,
+        "rms_mean": 0.10475,
+        "rms_cv": 0.978,
+        "f0_median_hz": 249.7,
+        "f0_iqr_hz": 264.5,
+        "f0_std_hz": 119.6,
+        "integrated_lufs": -15.9,
+        "lra_lu": 3.4,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_aditi_04_energetic_engaging",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/04_energetic_engaging.wav",
+      "raw_metrics": {
+        "duration_sec": 7.593,
+        "sample_rate": 44100,
+        "rms_mean": 0.00942,
+        "rms_cv": 1.08,
+        "f0_median_hz": 292.7,
+        "f0_iqr_hz": 303.2,
+        "f0_std_hz": 136.9,
+        "integrated_lufs": -35.7,
+        "lra_lu": 4.4,
+        "true_peak_dbfs": -16.0
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/04_energetic_engaging.wav",
+      "processed_metrics": {
+        "duration_sec": 5.471,
+        "sample_rate": 44100,
+        "rms_mean": 0.12431,
+        "rms_cv": 0.759,
+        "f0_median_hz": 343.1,
+        "f0_iqr_hz": 101.9,
+        "f0_std_hz": 56.5,
+        "integrated_lufs": -15.9,
+        "lra_lu": 1.2,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_aditi_05_cinematic_suspenseful",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/05_cinematic_suspenseful.wav",
+      "raw_metrics": {
+        "duration_sec": 6.722,
+        "sample_rate": 44100,
+        "rms_mean": 0.00678,
+        "rms_cv": 0.872,
+        "f0_median_hz": 210.0,
+        "f0_iqr_hz": 60.2,
+        "f0_std_hz": 70.1,
+        "integrated_lufs": -40.8,
+        "lra_lu": 1.2,
+        "true_peak_dbfs": -22.2
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/05_cinematic_suspenseful.wav",
+      "processed_metrics": {
+        "duration_sec": 5.782,
+        "sample_rate": 44100,
+        "rms_mean": 0.12768,
+        "rms_cv": 0.793,
+        "f0_median_hz": 227.7,
+        "f0_iqr_hz": 43.2,
+        "f0_std_hz": 33.8,
+        "integrated_lufs": -16.0,
+        "lra_lu": 1.3,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_aditi_06_expressive_storytelling",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/06_expressive_storytelling.wav",
+      "raw_metrics": {
+        "duration_sec": 6.246,
+        "sample_rate": 44100,
+        "rms_mean": 0.00701,
+        "rms_cv": 0.881,
+        "f0_median_hz": 261.5,
+        "f0_iqr_hz": 102.7,
+        "f0_std_hz": 72.9,
+        "integrated_lufs": -40.1,
+        "lra_lu": 3.1,
+        "true_peak_dbfs": -19.8
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/bn/aditi/06_expressive_storytelling.wav",
+      "processed_metrics": {
+        "duration_sec": 5.486,
+        "sample_rate": 44100,
+        "rms_mean": 0.12444,
+        "rms_cv": 0.786,
+        "f0_median_hz": 280.3,
+        "f0_iqr_hz": 99.3,
+        "f0_std_hz": 60.2,
+        "integrated_lufs": -15.9,
+        "lra_lu": 1.7,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_rohit_continuous",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_continuous.wav",
+      "raw_metrics": {
+        "duration_sec": 24.52,
+        "sample_rate": 44100,
+        "rms_mean": 0.05556,
+        "rms_cv": 0.937,
+        "f0_median_hz": 133.8,
+        "f0_iqr_hz": 46.5,
+        "f0_std_hz": 32.9,
+        "integrated_lufs": -22.4,
+        "lra_lu": 2.8,
+        "true_peak_dbfs": -3.6
+      },
+      "norm_only_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_continuous_norm_only.wav",
+      "norm_only_metrics": {
+        "duration_sec": 24.52,
+        "sample_rate": 44100,
+        "rms_mean": 0.11779,
+        "rms_cv": 0.887,
+        "f0_median_hz": 133.8,
+        "f0_iqr_hz": 46.5,
+        "f0_std_hz": 33.1,
+        "integrated_lufs": -16.2,
+        "lra_lu": 2.2,
+        "true_peak_dbfs": -1.5
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_continuous.wav",
+      "processed_metrics": {
+        "duration_sec": 23.712,
+        "sample_rate": 44100,
+        "rms_mean": 0.12688,
+        "rms_cv": 0.789,
+        "f0_median_hz": 135.4,
+        "f0_iqr_hz": 44.5,
+        "f0_std_hz": 31.3,
+        "integrated_lufs": -16.1,
+        "lra_lu": 2.0,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "hi_rohit_beat_directed",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_beat_directed.wav",
+      "raw_metrics": {
+        "duration_sec": 24.456,
+        "sample_rate": 44100,
+        "rms_mean": 0.06318,
+        "rms_cv": 0.968,
+        "f0_median_hz": 130.8,
+        "f0_iqr_hz": 44.8,
+        "f0_std_hz": 36.1,
+        "integrated_lufs": -21.1,
+        "lra_lu": 5.0,
+        "true_peak_dbfs": -1.9
+      },
+      "norm_only_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_beat_directed_norm_only.wav",
+      "norm_only_metrics": {
+        "duration_sec": 24.456,
+        "sample_rate": 44100,
+        "rms_mean": 0.11487,
+        "rms_cv": 0.899,
+        "f0_median_hz": 130.8,
+        "f0_iqr_hz": 44.9,
+        "f0_std_hz": 36.1,
+        "integrated_lufs": -16.3,
+        "lra_lu": 3.6,
+        "true_peak_dbfs": -1.5
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/hi_rohit_beat_directed.wav",
+      "processed_metrics": {
+        "duration_sec": 24.246,
+        "sample_rate": 44100,
+        "rms_mean": 0.12405,
+        "rms_cv": 0.807,
+        "f0_median_hz": 130.8,
+        "f0_iqr_hz": 46.1,
+        "f0_std_hz": 35.8,
+        "integrated_lufs": -16.2,
+        "lra_lu": 2.8,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_arjun_continuous",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_continuous.wav",
+      "raw_metrics": {
+        "duration_sec": 24.126,
+        "sample_rate": 44100,
+        "rms_mean": 0.02408,
+        "rms_cv": 0.953,
+        "f0_median_hz": 147.6,
+        "f0_iqr_hz": 79.6,
+        "f0_std_hz": 54.6,
+        "integrated_lufs": -29.6,
+        "lra_lu": 4.4,
+        "true_peak_dbfs": -10.1
+      },
+      "norm_only_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_continuous_norm_only.wav",
+      "norm_only_metrics": {
+        "duration_sec": 24.126,
+        "sample_rate": 44100,
+        "rms_mean": 0.11752,
+        "rms_cv": 0.847,
+        "f0_median_hz": 147.6,
+        "f0_iqr_hz": 79.5,
+        "f0_std_hz": 54.6,
+        "integrated_lufs": -16.5,
+        "lra_lu": 2.7,
+        "true_peak_dbfs": -1.5
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_continuous.wav",
+      "processed_metrics": {
+        "duration_sec": 23.437,
+        "sample_rate": 44100,
+        "rms_mean": 0.11525,
+        "rms_cv": 0.895,
+        "f0_median_hz": 157.3,
+        "f0_iqr_hz": 62.2,
+        "f0_std_hz": 47.7,
+        "integrated_lufs": -16.2,
+        "lra_lu": 2.7,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "bn_arjun_beat_directed",
+      "raw_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_beat_directed.wav",
+      "raw_metrics": {
+        "duration_sec": 24.021,
+        "sample_rate": 44100,
+        "rms_mean": 0.02524,
+        "rms_cv": 1.014,
+        "f0_median_hz": 150.2,
+        "f0_iqr_hz": 77.1,
+        "f0_std_hz": 54.6,
+        "integrated_lufs": -28.7,
+        "lra_lu": 6.2,
+        "true_peak_dbfs": -7.8
+      },
+      "norm_only_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_beat_directed_norm_only.wav",
+      "norm_only_metrics": {
+        "duration_sec": 24.021,
+        "sample_rate": 44100,
+        "rms_mean": 0.10984,
+        "rms_cv": 0.885,
+        "f0_median_hz": 150.2,
+        "f0_iqr_hz": 77.1,
+        "f0_std_hz": 54.6,
+        "integrated_lufs": -16.7,
+        "lra_lu": 3.0,
+        "true_peak_dbfs": -1.5
+      },
+      "processed_path": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/processed/narrations/bn_arjun_beat_directed.wav",
+      "processed_metrics": {
+        "duration_sec": 23.44,
+        "sample_rate": 44100,
+        "rms_mean": 0.11012,
+        "rms_cv": 0.914,
+        "f0_median_hz": 156.4,
+        "f0_iqr_hz": 55.2,
+        "f0_std_hz": 46.5,
+        "integrated_lufs": -16.4,
+        "lra_lu": 3.0,
+        "true_peak_dbfs": -1.5
+      }
+    }
+  ],
+  "ab_comparisons": [
+    {
+      "id": "ab_hi_rohit_6styles",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_hi_rohit_6styles.wav",
+      "metrics": {
+        "duration_sec": 32.826,
+        "sample_rate": 44100,
+        "rms_mean": 0.11586,
+        "rms_cv": 0.888,
+        "f0_median_hz": 143.4,
+        "f0_iqr_hz": 50.1,
+        "f0_std_hz": 42.0,
+        "integrated_lufs": -16.3,
+        "lra_lu": 1.7,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "ab_hi_divya_6styles",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_hi_divya_6styles.wav",
+      "metrics": {
+        "duration_sec": 30.365,
+        "sample_rate": 44100,
+        "rms_mean": 0.10714,
+        "rms_cv": 1.014,
+        "f0_median_hz": 180.7,
+        "f0_iqr_hz": 103.3,
+        "f0_std_hz": 59.9,
+        "integrated_lufs": -16.2,
+        "lra_lu": 2.5,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "ab_bn_arjun_6styles",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_bn_arjun_6styles.wav",
+      "metrics": {
+        "duration_sec": 32.205,
+        "sample_rate": 44100,
+        "rms_mean": 0.11524,
+        "rms_cv": 0.912,
+        "f0_median_hz": 150.2,
+        "f0_iqr_hz": 71.4,
+        "f0_std_hz": 54.2,
+        "integrated_lufs": -16.2,
+        "lra_lu": 2.8,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "ab_bn_aditi_6styles",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_bn_aditi_6styles.wav",
+      "metrics": {
+        "duration_sec": 37.483,
+        "sample_rate": 44100,
+        "rms_mean": 0.1084,
+        "rms_cv": 0.929,
+        "f0_median_hz": 261.5,
+        "f0_iqr_hz": 105.9,
+        "f0_std_hz": 85.9,
+        "integrated_lufs": -16.1,
+        "lra_lu": 2.4,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "ab_hi_continuous_vs_beat_directed",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_hi_continuous_vs_beat_directed.wav",
+      "metrics": {
+        "duration_sec": 48.693,
+        "sample_rate": 44100,
+        "rms_mean": 0.12366,
+        "rms_cv": 0.812,
+        "f0_median_hz": 133.4,
+        "f0_iqr_hz": 44.9,
+        "f0_std_hz": 34.8,
+        "integrated_lufs": -16.2,
+        "lra_lu": 2.4,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "ab_bn_continuous_vs_beat_directed",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_bn_continuous_vs_beat_directed.wav",
+      "metrics": {
+        "duration_sec": 47.612,
+        "sample_rate": 44100,
+        "rms_mean": 0.11106,
+        "rms_cv": 0.919,
+        "f0_median_hz": 157.3,
+        "f0_iqr_hz": 58.6,
+        "f0_std_hz": 47.4,
+        "integrated_lufs": -16.3,
+        "lra_lu": 3.2,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "ab_raw_norm_vs_postprocessed_hi_rohit",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_raw_norm_vs_postprocessed_hi_rohit.wav",
+      "metrics": {
+        "duration_sec": 49.437,
+        "sample_rate": 44100,
+        "rms_mean": 0.11774,
+        "rms_cv": 0.867,
+        "f0_median_hz": 130.8,
+        "f0_iqr_hz": 46.3,
+        "f0_std_hz": 37.0,
+        "integrated_lufs": -16.2,
+        "lra_lu": 3.3,
+        "true_peak_dbfs": -1.5
+      }
+    },
+    {
+      "id": "ab_raw_norm_vs_postprocessed_bn_arjun",
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/ab_comparisons/ab_raw_norm_vs_postprocessed_bn_arjun.wav",
+      "metrics": {
+        "duration_sec": 48.195,
+        "sample_rate": 44100,
+        "rms_mean": 0.10838,
+        "rms_cv": 0.914,
+        "f0_median_hz": 154.6,
+        "f0_iqr_hz": 66.4,
+        "f0_std_hz": 51.6,
+        "integrated_lufs": -16.5,
+        "lra_lu": 3.2,
+        "true_peak_dbfs": -1.5
+      }
+    }
+  ]
+}

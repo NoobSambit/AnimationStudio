@@ -20,7 +20,7 @@ Read the relevant global skill (`~/.gemini/config/skills/<skill>/SKILL.md`) befo
 - **3D & Lookdev**: `blender-core`, `blender-rendering`, `blender-lighting-lookdev`, `blender-animation`, `blender-asset-qa`.
   - **Blender 5.3.0** (`OPTIX` on RTX 4050 verified). Live MCP (`localhost:9876`) requires Blender GUI open with the MCP addon server connected; otherwise run headless via `blender-core/scripts/run_in_blender.py` (outside sandbox so `/opt/cuda`, `/opt/rocm`, `/opt/intel` dynamic libs resolve).
 - **Local Audio & Subtitles (`~/.local/share/indic-audio`)**:
-  - **TTS**: `ai4bharat/indic-parler-tts` (CPU, PyTorch `2.15.0+cpu`, 44.1 kHz WAV). Use `scripts/generate_tts.py` (includes `torchaudio` stub and `PreTrainedTokenizerFast` workaround—do not modify the venv).
+  - **TTS**: `ai4bharat/indic-parler-tts` (CPU, PyTorch `2.15.0+cpu`, 44.1 kHz WAV). Use `scripts/generate_tts.py` (includes `torchaudio` stub, `PreTrainedTokenizerFast` workaround, and silence/EOS retry guard—do not modify the venv). Keep `repetition_penalty=1.0` (values `>1.0` can suppress codebook EOS), pass explicit `seed`, and use `scripts/postprocess_audio.py` (`highpass=80`, gentle EQ/de-ess, 2.2:1 compression, `-16 LUFS` loudnorm) since raw TTS levels vary from `-18` to `-40 LUFS`.
   - **ASR / Subtitles**: `faster-whisper` (`Systran/faster-whisper-medium`, CPU `int8`). Use `scripts/transcribe_audio.py`.
 
 ## Hardware & Rendering Constraints

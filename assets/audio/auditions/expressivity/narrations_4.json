@@ -1,0 +1,220 @@
+[
+  {
+    "id": "hi_rohit_continuous",
+    "mode": "continuous",
+    "language": "hi",
+    "speaker": "Rohit",
+    "style": "multi_beat_continuous",
+    "text": "रुकिए, एक सेकंड ज़रा ध्यान दीजिए! आखिर ज़्यादातर लोग, सुबह उठते ही वही पुरानी गलती क्यों दोहराते हैं? दरअसल, दिन के पहले दस मिनट ही तय करते हैं, कि आपका दिमाग फोकस रहेगा या भटकेगा। और सबसे हैरानी की बात, इसके लिए किसी बड़े बदलाव की ज़रूरत ही नहीं है! बस एक शांत शुरुआत कीजिए, और पूरा दिन अपने आप बदलने लगेगा।",
+    "description": "Rohit speaks in an expressive, engaging, and animated Narration emotion with dynamic intonation and natural pacing across the story. Very clear audio, very close-up studio recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 0.95,
+      "top_p": 0.94,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 2200
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_continuous.wav"
+  },
+  {
+    "id": "hi_rohit_beat_directed",
+    "mode": "beat_directed",
+    "language": "hi",
+    "speaker": "Rohit",
+    "style": "multi_beat_directed",
+    "segments": [
+      {
+        "id": "beat1_opening",
+        "text": "रुकिए, एक सेकंड ज़रा ध्यान दीजिए!",
+        "description": "Rohit delivers an animated, attention-grabbing Surprise emotion opening at a slightly fast pace with rising intonation. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 1.0,
+          "top_p": 0.95,
+          "top_k": 60,
+          "repetition_penalty": 1.0,
+          "seed": 101,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 240,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_beats/beat1_opening.wav"
+      },
+      {
+        "id": "beat2_curiosity",
+        "text": "आखिर ज़्यादातर लोग, सुबह उठते ही वही पुरानी गलती क्यों दोहराते हैं?",
+        "description": "Rohit speaks in an expressive, curious, inquisitive tone with a slightly higher pitch and Surprise emotion. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 0.95,
+          "top_p": 0.94,
+          "top_k": 50,
+          "repetition_penalty": 1.0,
+          "seed": 102,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 280,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_beats/beat2_curiosity.wav"
+      },
+      {
+        "id": "beat3_explanation",
+        "text": "दरअसल, दिन के पहले दस मिनट ही तय करते हैं, कि आपका दिमाग फोकस रहेगा या भटकेगा।",
+        "description": "Rohit speaks in a warm, confident, and engaging Conversation emotion at a natural moderate pace with clear emphasis. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 0.88,
+          "top_p": 0.92,
+          "top_k": 50,
+          "repetition_penalty": 1.0,
+          "seed": 103,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 280,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_beats/beat3_explanation.wav"
+      },
+      {
+        "id": "beat4_revelation",
+        "text": "और सबसे हैरानी की बात, इसके लिए किसी बड़े बदलाव की ज़रूरत ही नहीं है!",
+        "description": "Rohit speaks in a slightly slower, dramatic Narration emotion with deep emphasis, wonder, and expressive weight. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 0.95,
+          "top_p": 0.93,
+          "top_k": 50,
+          "repetition_penalty": 1.0,
+          "seed": 104,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 300,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_beats/beat4_revelation.wav"
+      },
+      {
+        "id": "beat5_conclusion",
+        "text": "बस एक शांत शुरुआत कीजिए, और पूरा दिन अपने आप बदलने लगेगा।",
+        "description": "Rohit speaks in a warm, Happy, and uplifting Conversation emotion with a satisfying, encouraging tone at a moderate pace. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 0.9,
+          "top_p": 0.92,
+          "top_k": 50,
+          "repetition_penalty": 1.0,
+          "seed": 105,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 0,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_beats/beat5_conclusion.wav"
+      }
+    ],
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/hi_rohit_beat_directed.wav"
+  },
+  {
+    "id": "bn_arjun_continuous",
+    "mode": "continuous",
+    "language": "bn",
+    "speaker": "Arjun",
+    "style": "multi_beat_continuous",
+    "text": "দাঁড়ান, মাত্র একটা মিনিট মন দিয়ে শুনুন! আচ্ছা, বেশিরভাগ মানুষই সকালে উঠেই, একই ভুল কেন বারবার করেন? আসলে দিনের প্রথম দশটা মিনিটই ঠিক করে দেয়, আপনার মন কতটা শান্ত আর ফোকাসড থাকবে। আর সবচেয়ে অবাক করা বিষয় হলো, এর জন্য কোনো বড় পরিবর্তনেরই দরকার নেই! শুধু শান্তভাবে দিনটা শুরু করুন, আর পুরো দিনটাই নিজে থেকে বদলে যাবে।",
+    "description": "Arjun speaks in an expressive, engaging, and animated Narration emotion with dynamic intonation and natural pacing across the story. Very clear audio, very close-up studio recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 0.95,
+      "top_p": 0.94,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 2200
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_continuous.wav"
+  },
+  {
+    "id": "bn_arjun_beat_directed",
+    "mode": "beat_directed",
+    "language": "bn",
+    "speaker": "Arjun",
+    "style": "multi_beat_directed",
+    "segments": [
+      {
+        "id": "beat1_opening",
+        "text": "দাঁড়ান, মাত্র একটা মিনিট মন দিয়ে শুনুন!",
+        "description": "Arjun delivers an animated, attention-grabbing Surprise emotion opening at a slightly fast pace with rising intonation. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 1.0,
+          "top_p": 0.95,
+          "top_k": 60,
+          "repetition_penalty": 1.0,
+          "seed": 201,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 240,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_beats/beat1_opening.wav"
+      },
+      {
+        "id": "beat2_curiosity",
+        "text": "আচ্ছা, বেশিরভাগ মানুষই সকালে উঠেই, একই ভুল কেন বারবার করেন?",
+        "description": "Arjun speaks in an expressive, curious, inquisitive tone with a slightly higher pitch and Surprise emotion. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 0.95,
+          "top_p": 0.94,
+          "top_k": 50,
+          "repetition_penalty": 1.0,
+          "seed": 202,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 280,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_beats/beat2_curiosity.wav"
+      },
+      {
+        "id": "beat3_explanation",
+        "text": "আসলে দিনের প্রথম দশটা মিনিটই ঠিক করে দেয়, আপনার মন কতটা শান্ত আর ফোকাসড থাকবে।",
+        "description": "Arjun speaks in a warm, confident, and engaging Conversation emotion at a natural moderate pace with clear emphasis. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 0.88,
+          "top_p": 0.92,
+          "top_k": 50,
+          "repetition_penalty": 1.0,
+          "seed": 203,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 280,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_beats/beat3_explanation.wav"
+      },
+      {
+        "id": "beat4_revelation",
+        "text": "আর সবচেয়ে অবাক করা বিষয় হলো, এর জন্য কোনো বড় পরিবর্তনেরই দরকার নেই!",
+        "description": "Arjun speaks in a slightly slower, dramatic Narration emotion with deep emphasis, wonder, and expressive weight. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 0.95,
+          "top_p": 0.93,
+          "top_k": 50,
+          "repetition_penalty": 1.0,
+          "seed": 204,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 300,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_beats/beat4_revelation.wav"
+      },
+      {
+        "id": "beat5_conclusion",
+        "text": "শুধু শান্তভাবে দিনটা শুরু করুন, আর পুরো দিনটাই নিজে থেকে বদলে যাবে।",
+        "description": "Arjun speaks in a warm, Happy, and uplifting Conversation emotion with a satisfying, encouraging tone at a moderate pace. Very clear audio, very close-up studio recording with no background noise.",
+        "generation_params": {
+          "do_sample": true,
+          "temperature": 0.9,
+          "top_p": 0.92,
+          "top_k": 50,
+          "repetition_penalty": 1.0,
+          "seed": 205,
+          "max_new_tokens": 900
+        },
+        "pause_after_ms": 0,
+        "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_beats/beat5_conclusion.wav"
+      }
+    ],
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/narrations/bn_arjun_beat_directed.wav"
+  }
+]

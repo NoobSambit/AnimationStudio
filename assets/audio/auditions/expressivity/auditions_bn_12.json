@@ -1,0 +1,218 @@
+[
+  {
+    "id": "bn_arjun_01_neutral_baseline",
+    "language": "bn",
+    "speaker": "Arjun",
+    "style": "01_neutral_baseline",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Arjun speaks in a monotone, neutral tone at a moderate pace with balanced pitch. The recording is very clear audio, close-sounding, with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/01_neutral_baseline.wav"
+  },
+  {
+    "id": "bn_arjun_02_natural_conversational",
+    "language": "bn",
+    "speaker": "Arjun",
+    "style": "02_natural_conversational",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Arjun speaks in a warm, natural Conversation emotion with a slightly expressive and friendly tone at a moderate pace. Very clear audio, very close-up studio recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 0.85,
+      "top_p": 0.92,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/02_natural_conversational.wav"
+  },
+  {
+    "id": "bn_arjun_03_curious_inquisitive",
+    "language": "bn",
+    "speaker": "Arjun",
+    "style": "03_curious_inquisitive",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Arjun speaks in an expressive, curious, and inquisitive tone with a slightly higher pitch, dynamic intonation, and Surprise emotion. Very clear audio, very close-sounding recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 0.95,
+      "top_p": 0.95,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/03_curious_inquisitive.wav"
+  },
+  {
+    "id": "bn_arjun_04_energetic_engaging",
+    "language": "bn",
+    "speaker": "Arjun",
+    "style": "04_energetic_engaging",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Arjun delivers an animated, energetic, and Happy emotion speech at a slightly fast pace with a higher pitch and lively expressivity. Very clear audio, very close-up studio recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 60,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/04_energetic_engaging.wav"
+  },
+  {
+    "id": "bn_arjun_05_cinematic_suspenseful",
+    "language": "bn",
+    "speaker": "Arjun",
+    "style": "05_cinematic_suspenseful",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Arjun speaks in a slightly slower, low-pitched, dramatic Narration emotion with deep emotional depth and intense suspenseful expressivity. Very clear audio, very close-sounding recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 0.9,
+      "top_p": 0.92,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/05_cinematic_suspenseful.wav"
+  },
+  {
+    "id": "bn_arjun_06_expressive_storytelling",
+    "language": "bn",
+    "speaker": "Arjun",
+    "style": "06_expressive_storytelling",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Arjun speaks with a very expressive, emotive, and animated storytelling Narration tone, varying pitch dynamically at a natural pace. Very clear audio, very close-up studio recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 1.05,
+      "top_p": 0.95,
+      "top_k": 60,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/arjun/06_expressive_storytelling.wav"
+  },
+  {
+    "id": "bn_aditi_01_neutral_baseline",
+    "language": "bn",
+    "speaker": "Aditi",
+    "style": "01_neutral_baseline",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Aditi speaks in a monotone, neutral tone at a moderate pace with balanced pitch. The recording is very clear audio, close-sounding, with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/01_neutral_baseline.wav"
+  },
+  {
+    "id": "bn_aditi_02_natural_conversational",
+    "language": "bn",
+    "speaker": "Aditi",
+    "style": "02_natural_conversational",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Aditi speaks in a warm, natural Conversation emotion with a slightly expressive and friendly tone at a moderate pace. Very clear audio, very close-up studio recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 0.85,
+      "top_p": 0.92,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/02_natural_conversational.wav"
+  },
+  {
+    "id": "bn_aditi_03_curious_inquisitive",
+    "language": "bn",
+    "speaker": "Aditi",
+    "style": "03_curious_inquisitive",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Aditi speaks in an expressive, curious, and inquisitive tone with a slightly higher pitch, dynamic intonation, and Surprise emotion. Very clear audio, very close-sounding recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 0.95,
+      "top_p": 0.95,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/03_curious_inquisitive.wav"
+  },
+  {
+    "id": "bn_aditi_04_energetic_engaging",
+    "language": "bn",
+    "speaker": "Aditi",
+    "style": "04_energetic_engaging",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Aditi delivers an animated, energetic, and Happy emotion speech at a slightly fast pace with a higher pitch and lively expressivity. Very clear audio, very close-up studio recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 60,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/04_energetic_engaging.wav"
+  },
+  {
+    "id": "bn_aditi_05_cinematic_suspenseful",
+    "language": "bn",
+    "speaker": "Aditi",
+    "style": "05_cinematic_suspenseful",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Aditi speaks in a slightly slower, low-pitched, dramatic Narration emotion with deep emotional depth and intense suspenseful expressivity. Very clear audio, very close-sounding recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 0.9,
+      "top_p": 0.92,
+      "top_k": 50,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/05_cinematic_suspenseful.wav"
+  },
+  {
+    "id": "bn_aditi_06_expressive_storytelling",
+    "language": "bn",
+    "speaker": "Aditi",
+    "style": "06_expressive_storytelling",
+    "text": "ভেবে দেখেছেন কি, সকালের মাত্র দশটা মিনিট, আপনার পুরো দিনটাই বদলে দিতে পারে!",
+    "description": "Aditi speaks with a very expressive, emotive, and animated storytelling Narration tone, varying pitch dynamically at a natural pace. Very clear audio, very close-up studio recording with no background noise.",
+    "generation_params": {
+      "do_sample": true,
+      "temperature": 1.05,
+      "top_p": 0.95,
+      "top_k": 60,
+      "repetition_penalty": 1.0,
+      "seed": 42,
+      "max_new_tokens": 1000
+    },
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/expressivity/bn/aditi/06_expressive_storytelling.wav"
+  }
+]
