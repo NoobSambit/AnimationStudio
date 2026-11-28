@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.blend1
+*.blend2
+.hyperframes/artifacts/
+.hyperframes/cache/
+renders/
+*.mp4
+*.mov
+*.mkv
+*.exr
+!assets/audio/auditions/*.wav
+!assets/typography-check/*.png

@@ -1,0 +1,627 @@
+{
+  "id": "hi_male",
+  "audio": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_male_rohit.wav",
+  "model": "Systran/faster-whisper-medium",
+  "language": "hi",
+  "initial_prompt_used": false,
+  "detected_language": "hi",
+  "language_probability": 1.0,
+  "audio_duration_sec": 9.81,
+  "transcribe_sec": 5.099,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.48,
+      "text": "क्या आपने कभी सोचा है कि आंकी एक छोटी सी आतर्थ पूरा दिन बदल सकती हैं?",
+      "words": [
+        {
+          "id": "w0",
+          "text": "क्या",
+          "start": 0.0,
+          "end": 0.42,
+          "probability": 0.914
+        },
+        {
+          "id": "w1",
+          "text": "आपने",
+          "start": 0.42,
+          "end": 0.78,
+          "probability": 0.936
+        },
+        {
+          "id": "w2",
+          "text": "कभी",
+          "start": 0.78,
+          "end": 1.02,
+          "probability": 0.934
+        },
+        {
+          "id": "w3",
+          "text": "सोचा",
+          "start": 1.02,
+          "end": 1.44,
+          "probability": 0.948
+        },
+        {
+          "id": "w4",
+          "text": "है",
+          "start": 1.44,
+          "end": 1.56,
+          "probability": 0.964
+        },
+        {
+          "id": "w5",
+          "text": "कि",
+          "start": 1.56,
+          "end": 1.76,
+          "probability": 0.924
+        },
+        {
+          "id": "w6",
+          "text": "आंकी",
+          "start": 1.76,
+          "end": 2.42,
+          "probability": 0.585
+        },
+        {
+          "id": "w7",
+          "text": "एक",
+          "start": 2.42,
+          "end": 2.64,
+          "probability": 0.943
+        },
+        {
+          "id": "w8",
+          "text": "छोटी",
+          "start": 2.64,
+          "end": 3.06,
+          "probability": 0.864
+        },
+        {
+          "id": "w9",
+          "text": "सी",
+          "start": 3.06,
+          "end": 3.16,
+          "probability": 0.942
+        },
+        {
+          "id": "w10",
+          "text": "आतर्थ",
+          "start": 3.16,
+          "end": 3.6,
+          "probability": 0.552
+        },
+        {
+          "id": "w11",
+          "text": "पूरा",
+          "start": 3.6,
+          "end": 3.82,
+          "probability": 0.95
+        },
+        {
+          "id": "w12",
+          "text": "दिन",
+          "start": 3.82,
+          "end": 4.3,
+          "probability": 0.957
+        },
+        {
+          "id": "w13",
+          "text": "बदल",
+          "start": 4.3,
+          "end": 4.62,
+          "probability": 0.945
+        },
+        {
+          "id": "w14",
+          "text": "सकती",
+          "start": 4.62,
+          "end": 5.0,
+          "probability": 0.893
+        },
+        {
+          "id": "w15",
+          "text": "हैं?",
+          "start": 5.0,
+          "end": 5.48,
+          "probability": 0.891
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.5,
+      "end": 9.52,
+      "text": "बस सुबह के पहले 10 मिनट अपणे लिए रखीए, और फरक खुत दे कीई.",
+      "words": [
+        {
+          "id": "w16",
+          "text": "बस",
+          "start": 5.5,
+          "end": 5.62,
+          "probability": 0.906
+        },
+        {
+          "id": "w17",
+          "text": "सुबह",
+          "start": 5.62,
+          "end": 5.98,
+          "probability": 0.694
+        },
+        {
+          "id": "w18",
+          "text": "के",
+          "start": 5.98,
+          "end": 6.14,
+          "probability": 0.864
+        },
+        {
+          "id": "w19",
+          "text": "पहले",
+          "start": 6.14,
+          "end": 6.48,
+          "probability": 0.975
+        },
+        {
+          "id": "w20",
+          "text": "10",
+          "start": 6.48,
+          "end": 6.7,
+          "probability": 0.557
+        },
+        {
+          "id": "w21",
+          "text": "मिनट",
+          "start": 6.7,
+          "end": 7.18,
+          "probability": 0.817
+        },
+        {
+          "id": "w22",
+          "text": "अपणे",
+          "start": 7.18,
+          "end": 7.56,
+          "probability": 0.821
+        },
+        {
+          "id": "w23",
+          "text": "लिए",
+          "start": 7.56,
+          "end": 7.74,
+          "probability": 0.838
+        },
+        {
+          "id": "w24",
+          "text": "रखीए,",
+          "start": 7.74,
+          "end": 8.3,
+          "probability": 0.773
+        },
+        {
+          "id": "w25",
+          "text": "और",
+          "start": 8.46,
+          "end": 8.6,
+          "probability": 0.988
+        },
+        {
+          "id": "w26",
+          "text": "फरक",
+          "start": 8.6,
+          "end": 8.86,
+          "probability": 0.906
+        },
+        {
+          "id": "w27",
+          "text": "खुत",
+          "start": 8.86,
+          "end": 9.12,
+          "probability": 0.521
+        },
+        {
+          "id": "w28",
+          "text": "दे",
+          "start": 9.12,
+          "end": 9.24,
+          "probability": 0.947
+        },
+        {
+          "id": "w29",
+          "text": "कीई.",
+          "start": 9.24,
+          "end": 9.52,
+          "probability": 0.514
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w0",
+      "text": "क्या",
+      "start": 0.0,
+      "end": 0.42,
+      "probability": 0.914
+    },
+    {
+      "id": "w1",
+      "text": "आपने",
+      "start": 0.42,
+      "end": 0.78,
+      "probability": 0.936
+    },
+    {
+      "id": "w2",
+      "text": "कभी",
+      "start": 0.78,
+      "end": 1.02,
+      "probability": 0.934
+    },
+    {
+      "id": "w3",
+      "text": "सोचा",
+      "start": 1.02,
+      "end": 1.44,
+      "probability": 0.948
+    },
+    {
+      "id": "w4",
+      "text": "है",
+      "start": 1.44,
+      "end": 1.56,
+      "probability": 0.964
+    },
+    {
+      "id": "w5",
+      "text": "कि",
+      "start": 1.56,
+      "end": 1.76,
+      "probability": 0.924
+    },
+    {
+      "id": "w6",
+      "text": "आंकी",
+      "start": 1.76,
+      "end": 2.42,
+      "probability": 0.585
+    },
+    {
+      "id": "w7",
+      "text": "एक",
+      "start": 2.42,
+      "end": 2.64,
+      "probability": 0.943
+    },
+    {
+      "id": "w8",
+      "text": "छोटी",
+      "start": 2.64,
+      "end": 3.06,
+      "probability": 0.864
+    },
+    {
+      "id": "w9",
+      "text": "सी",
+      "start": 3.06,
+      "end": 3.16,
+      "probability": 0.942
+    },
+    {
+      "id": "w10",
+      "text": "आतर्थ",
+      "start": 3.16,
+      "end": 3.6,
+      "probability": 0.552
+    },
+    {
+      "id": "w11",
+      "text": "पूरा",
+      "start": 3.6,
+      "end": 3.82,
+      "probability": 0.95
+    },
+    {
+      "id": "w12",
+      "text": "दिन",
+      "start": 3.82,
+      "end": 4.3,
+      "probability": 0.957
+    },
+    {
+      "id": "w13",
+      "text": "बदल",
+      "start": 4.3,
+      "end": 4.62,
+      "probability": 0.945
+    },
+    {
+      "id": "w14",
+      "text": "सकती",
+      "start": 4.62,
+      "end": 5.0,
+      "probability": 0.893
+    },
+    {
+      "id": "w15",
+      "text": "हैं?",
+      "start": 5.0,
+      "end": 5.48,
+      "probability": 0.891
+    },
+    {
+      "id": "w16",
+      "text": "बस",
+      "start": 5.5,
+      "end": 5.62,
+      "probability": 0.906
+    },
+    {
+      "id": "w17",
+      "text": "सुबह",
+      "start": 5.62,
+      "end": 5.98,
+      "probability": 0.694
+    },
+    {
+      "id": "w18",
+      "text": "के",
+      "start": 5.98,
+      "end": 6.14,
+      "probability": 0.864
+    },
+    {
+      "id": "w19",
+      "text": "पहले",
+      "start": 6.14,
+      "end": 6.48,
+      "probability": 0.975
+    },
+    {
+      "id": "w20",
+      "text": "10",
+      "start": 6.48,
+      "end": 6.7,
+      "probability": 0.557
+    },
+    {
+      "id": "w21",
+      "text": "मिनट",
+      "start": 6.7,
+      "end": 7.18,
+      "probability": 0.817
+    },
+    {
+      "id": "w22",
+      "text": "अपणे",
+      "start": 7.18,
+      "end": 7.56,
+      "probability": 0.821
+    },
+    {
+      "id": "w23",
+      "text": "लिए",
+      "start": 7.56,
+      "end": 7.74,
+      "probability": 0.838
+    },
+    {
+      "id": "w24",
+      "text": "रखीए,",
+      "start": 7.74,
+      "end": 8.3,
+      "probability": 0.773
+    },
+    {
+      "id": "w25",
+      "text": "और",
+      "start": 8.46,
+      "end": 8.6,
+      "probability": 0.988
+    },
+    {
+      "id": "w26",
+      "text": "फरक",
+      "start": 8.6,
+      "end": 8.86,
+      "probability": 0.906
+    },
+    {
+      "id": "w27",
+      "text": "खुत",
+      "start": 8.86,
+      "end": 9.12,
+      "probability": 0.521
+    },
+    {
+      "id": "w28",
+      "text": "दे",
+      "start": 9.12,
+      "end": 9.24,
+      "probability": 0.947
+    },
+    {
+      "id": "w29",
+      "text": "कीई.",
+      "start": 9.24,
+      "end": 9.52,
+      "probability": 0.514
+    }
+  ],
+  "canonical_words": [
+    {
+      "id": "c0",
+      "text": "क्या",
+      "start": 0.0,
+      "end": 0.397
+    },
+    {
+      "id": "c1",
+      "text": "आपने",
+      "start": 0.397,
+      "end": 0.793
+    },
+    {
+      "id": "c2",
+      "text": "कभी",
+      "start": 0.793,
+      "end": 1.091
+    },
+    {
+      "id": "c3",
+      "text": "सोचा",
+      "start": 1.091,
+      "end": 1.487
+    },
+    {
+      "id": "c4",
+      "text": "है",
+      "start": 1.487,
+      "end": 1.686
+    },
+    {
+      "id": "c5",
+      "text": "कि",
+      "start": 1.686,
+      "end": 1.884
+    },
+    {
+      "id": "c6",
+      "text": "आपकी",
+      "start": 1.884,
+      "end": 2.281
+    },
+    {
+      "id": "c7",
+      "text": "एक",
+      "start": 2.281,
+      "end": 2.479
+    },
+    {
+      "id": "c8",
+      "text": "छोटी",
+      "start": 2.479,
+      "end": 2.876
+    },
+    {
+      "id": "c9",
+      "text": "सी",
+      "start": 2.876,
+      "end": 3.074
+    },
+    {
+      "id": "c10",
+      "text": "आदत",
+      "start": 3.074,
+      "end": 3.372
+    },
+    {
+      "id": "c11",
+      "text": "पूरा",
+      "start": 3.372,
+      "end": 3.768
+    },
+    {
+      "id": "c12",
+      "text": "दिन",
+      "start": 3.768,
+      "end": 4.066
+    },
+    {
+      "id": "c13",
+      "text": "बदल",
+      "start": 4.066,
+      "end": 4.363
+    },
+    {
+      "id": "c14",
+      "text": "सकती",
+      "start": 4.363,
+      "end": 4.76
+    },
+    {
+      "id": "c15",
+      "text": "है?",
+      "start": 4.76,
+      "end": 5.057
+    },
+    {
+      "id": "c16",
+      "text": "बस",
+      "start": 5.057,
+      "end": 5.256
+    },
+    {
+      "id": "c17",
+      "text": "सुबह",
+      "start": 5.256,
+      "end": 5.652
+    },
+    {
+      "id": "c18",
+      "text": "के",
+      "start": 5.652,
+      "end": 5.851
+    },
+    {
+      "id": "c19",
+      "text": "पहले",
+      "start": 5.851,
+      "end": 6.247
+    },
+    {
+      "id": "c20",
+      "text": "दस",
+      "start": 6.247,
+      "end": 6.446
+    },
+    {
+      "id": "c21",
+      "text": "मिनट",
+      "start": 6.446,
+      "end": 6.842
+    },
+    {
+      "id": "c22",
+      "text": "अपने",
+      "start": 6.842,
+      "end": 7.239
+    },
+    {
+      "id": "c23",
+      "text": "लिए",
+      "start": 7.239,
+      "end": 7.537
+    },
+    {
+      "id": "c24",
+      "text": "रखिए,",
+      "start": 7.537,
+      "end": 8.032
+    },
+    {
+      "id": "c25",
+      "text": "और",
+      "start": 8.032,
+      "end": 8.231
+    },
+    {
+      "id": "c26",
+      "text": "फर्क",
+      "start": 8.231,
+      "end": 8.627
+    },
+    {
+      "id": "c27",
+      "text": "खुद",
+      "start": 8.627,
+      "end": 8.925
+    },
+    {
+      "id": "c28",
+      "text": "देखिए।",
+      "start": 8.925,
+      "end": 9.52
+    }
+  ]
+}

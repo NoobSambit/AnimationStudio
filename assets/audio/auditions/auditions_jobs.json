@@ -1,0 +1,34 @@
+[
+  {
+    "id": "hi_male",
+    "language": "hi",
+    "speaker": "Rohit",
+    "text": "क्या आपने कभी सोचा है कि आपकी एक छोटी सी आदत पूरा दिन बदल सकती है? बस सुबह के पहले दस मिनट अपने लिए रखिए, और फर्क खुद देखिए।",
+    "description": "Rohit speaks with a warm, slightly expressive tone at a moderate pace. His voice is clear, natural, and captured in a close-up studio recording with very clear audio and no background noise.",
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_male_rohit.wav"
+  },
+  {
+    "id": "hi_female",
+    "language": "hi",
+    "speaker": "Divya",
+    "text": "सोचिए, सिर्फ साठ सेकंड में हर एक फ्रेम की कीमत बढ़ जाती है। कहानी वहीं से शुरू होती है, जहाँ ध्यान टिकता है।",
+    "description": "Divya speaks in a slightly expressive, engaging, and crisp tone at a moderate speed with a balanced pitch. The recording is very clear audio, close-sounding, with no background noise.",
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_female_divya.wav"
+  },
+  {
+    "id": "bn_male",
+    "language": "bn",
+    "speaker": "Arjun",
+    "text": "একটা কথা ভেবে দেখেছেন কি, সকালের প্রথম দশ মিনিট কীভাবে আপনার পুরো দিনটাকে বদলে দিতে পারে? শান্ত হয়ে একটু শুনুন, আসল পার্থক্যটা ঠিক এখানেই।",
+    "description": "Arjun speaks in a calm, warm, and slightly expressive conversational tone at a moderate pace. Very clear audio, close-up studio recording with no background noise.",
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_male_arjun.wav"
+  },
+  {
+    "id": "bn_female",
+    "language": "bn",
+    "speaker": "Aditi",
+    "text": "ভাবুন তো, মাত্র ষাট সেকেন্ডের মধ্যে একটা গোটা গল্প বলা কি সত্যিই সম্ভব? ঠিক সেটাই হয়, যখন কথা আর দৃশ্য একসাথে মিলে গিয়ে প্রাণ পায়।",
+    "description": "Aditi speaks with a bright, clear, and expressive tone at a natural moderate pace. Very clear audio, close-sounding studio quality with no background noise.",
+    "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_female_aditi.wav"
+  }
+]

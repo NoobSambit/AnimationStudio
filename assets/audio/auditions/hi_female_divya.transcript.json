@@ -1,0 +1,493 @@
+{
+  "id": "hi_female",
+  "audio": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_female_divya.wav",
+  "model": "Systran/faster-whisper-medium",
+  "language": "hi",
+  "initial_prompt_used": false,
+  "detected_language": "hi",
+  "language_probability": 1.0,
+  "audio_duration_sec": 9.601,
+  "transcribe_sec": 3.947,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.11,
+      "end": 5.13,
+      "text": "सोची शिर्फ साट सेकिन में हर एक फ्रेम की कीमत बढ़ जाती है",
+      "words": [
+        {
+          "id": "w0",
+          "text": "सोची",
+          "start": 0.11,
+          "end": 1.25,
+          "probability": 0.715
+        },
+        {
+          "id": "w1",
+          "text": "शिर्फ",
+          "start": 1.25,
+          "end": 1.89,
+          "probability": 0.715
+        },
+        {
+          "id": "w2",
+          "text": "साट",
+          "start": 1.89,
+          "end": 2.19,
+          "probability": 0.861
+        },
+        {
+          "id": "w3",
+          "text": "सेकिन",
+          "start": 2.19,
+          "end": 2.51,
+          "probability": 0.83
+        },
+        {
+          "id": "w4",
+          "text": "में",
+          "start": 2.51,
+          "end": 2.93,
+          "probability": 0.833
+        },
+        {
+          "id": "w5",
+          "text": "हर",
+          "start": 2.93,
+          "end": 3.19,
+          "probability": 0.89
+        },
+        {
+          "id": "w6",
+          "text": "एक",
+          "start": 3.19,
+          "end": 3.31,
+          "probability": 0.853
+        },
+        {
+          "id": "w7",
+          "text": "फ्रेम",
+          "start": 3.31,
+          "end": 3.55,
+          "probability": 0.782
+        },
+        {
+          "id": "w8",
+          "text": "की",
+          "start": 3.55,
+          "end": 3.71,
+          "probability": 0.932
+        },
+        {
+          "id": "w9",
+          "text": "कीमत",
+          "start": 3.71,
+          "end": 4.13,
+          "probability": 0.705
+        },
+        {
+          "id": "w10",
+          "text": "बढ़",
+          "start": 4.13,
+          "end": 4.41,
+          "probability": 0.89
+        },
+        {
+          "id": "w11",
+          "text": "जाती",
+          "start": 4.41,
+          "end": 4.81,
+          "probability": 0.84
+        },
+        {
+          "id": "w12",
+          "text": "है",
+          "start": 4.81,
+          "end": 5.13,
+          "probability": 0.978
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.69,
+      "end": 9.19,
+      "text": "कहानी वही से शुरू हुती ए जहां ध्यान तिकता है",
+      "words": [
+        {
+          "id": "w13",
+          "text": "कहानी",
+          "start": 5.69,
+          "end": 6.37,
+          "probability": 0.767
+        },
+        {
+          "id": "w14",
+          "text": "वही",
+          "start": 6.37,
+          "end": 6.65,
+          "probability": 0.937
+        },
+        {
+          "id": "w15",
+          "text": "से",
+          "start": 6.65,
+          "end": 6.81,
+          "probability": 0.797
+        },
+        {
+          "id": "w16",
+          "text": "शुरू",
+          "start": 6.81,
+          "end": 7.13,
+          "probability": 0.899
+        },
+        {
+          "id": "w17",
+          "text": "हुती",
+          "start": 7.13,
+          "end": 7.47,
+          "probability": 0.73
+        },
+        {
+          "id": "w18",
+          "text": "ए",
+          "start": 7.47,
+          "end": 7.89,
+          "probability": 0.213
+        },
+        {
+          "id": "w19",
+          "text": "जहां",
+          "start": 7.89,
+          "end": 8.31,
+          "probability": 0.906
+        },
+        {
+          "id": "w20",
+          "text": "ध्यान",
+          "start": 8.31,
+          "end": 8.61,
+          "probability": 0.823
+        },
+        {
+          "id": "w21",
+          "text": "तिकता",
+          "start": 8.61,
+          "end": 9.01,
+          "probability": 0.772
+        },
+        {
+          "id": "w22",
+          "text": "है",
+          "start": 9.01,
+          "end": 9.19,
+          "probability": 0.983
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w0",
+      "text": "सोची",
+      "start": 0.11,
+      "end": 1.25,
+      "probability": 0.715
+    },
+    {
+      "id": "w1",
+      "text": "शिर्फ",
+      "start": 1.25,
+      "end": 1.89,
+      "probability": 0.715
+    },
+    {
+      "id": "w2",
+      "text": "साट",
+      "start": 1.89,
+      "end": 2.19,
+      "probability": 0.861
+    },
+    {
+      "id": "w3",
+      "text": "सेकिन",
+      "start": 2.19,
+      "end": 2.51,
+      "probability": 0.83
+    },
+    {
+      "id": "w4",
+      "text": "में",
+      "start": 2.51,
+      "end": 2.93,
+      "probability": 0.833
+    },
+    {
+      "id": "w5",
+      "text": "हर",
+      "start": 2.93,
+      "end": 3.19,
+      "probability": 0.89
+    },
+    {
+      "id": "w6",
+      "text": "एक",
+      "start": 3.19,
+      "end": 3.31,
+      "probability": 0.853
+    },
+    {
+      "id": "w7",
+      "text": "फ्रेम",
+      "start": 3.31,
+      "end": 3.55,
+      "probability": 0.782
+    },
+    {
+      "id": "w8",
+      "text": "की",
+      "start": 3.55,
+      "end": 3.71,
+      "probability": 0.932
+    },
+    {
+      "id": "w9",
+      "text": "कीमत",
+      "start": 3.71,
+      "end": 4.13,
+      "probability": 0.705
+    },
+    {
+      "id": "w10",
+      "text": "बढ़",
+      "start": 4.13,
+      "end": 4.41,
+      "probability": 0.89
+    },
+    {
+      "id": "w11",
+      "text": "जाती",
+      "start": 4.41,
+      "end": 4.81,
+      "probability": 0.84
+    },
+    {
+      "id": "w12",
+      "text": "है",
+      "start": 4.81,
+      "end": 5.13,
+      "probability": 0.978
+    },
+    {
+      "id": "w13",
+      "text": "कहानी",
+      "start": 5.69,
+      "end": 6.37,
+      "probability": 0.767
+    },
+    {
+      "id": "w14",
+      "text": "वही",
+      "start": 6.37,
+      "end": 6.65,
+      "probability": 0.937
+    },
+    {
+      "id": "w15",
+      "text": "से",
+      "start": 6.65,
+      "end": 6.81,
+      "probability": 0.797
+    },
+    {
+      "id": "w16",
+      "text": "शुरू",
+      "start": 6.81,
+      "end": 7.13,
+      "probability": 0.899
+    },
+    {
+      "id": "w17",
+      "text": "हुती",
+      "start": 7.13,
+      "end": 7.47,
+      "probability": 0.73
+    },
+    {
+      "id": "w18",
+      "text": "ए",
+      "start": 7.47,
+      "end": 7.89,
+      "probability": 0.213
+    },
+    {
+      "id": "w19",
+      "text": "जहां",
+      "start": 7.89,
+      "end": 8.31,
+      "probability": 0.906
+    },
+    {
+      "id": "w20",
+      "text": "ध्यान",
+      "start": 8.31,
+      "end": 8.61,
+      "probability": 0.823
+    },
+    {
+      "id": "w21",
+      "text": "तिकता",
+      "start": 8.61,
+      "end": 9.01,
+      "probability": 0.772
+    },
+    {
+      "id": "w22",
+      "text": "है",
+      "start": 9.01,
+      "end": 9.19,
+      "probability": 0.983
+    }
+  ],
+  "canonical_words": [
+    {
+      "id": "c0",
+      "text": "सोचिए,",
+      "start": 0.11,
+      "end": 1.25
+    },
+    {
+      "id": "c1",
+      "text": "सिर्फ",
+      "start": 1.25,
+      "end": 1.89
+    },
+    {
+      "id": "c2",
+      "text": "साठ",
+      "start": 1.89,
+      "end": 2.19
+    },
+    {
+      "id": "c3",
+      "text": "सेकंड",
+      "start": 2.19,
+      "end": 2.51
+    },
+    {
+      "id": "c4",
+      "text": "में",
+      "start": 2.51,
+      "end": 2.93
+    },
+    {
+      "id": "c5",
+      "text": "हर",
+      "start": 2.93,
+      "end": 3.19
+    },
+    {
+      "id": "c6",
+      "text": "एक",
+      "start": 3.19,
+      "end": 3.31
+    },
+    {
+      "id": "c7",
+      "text": "फ्रेम",
+      "start": 3.31,
+      "end": 3.55
+    },
+    {
+      "id": "c8",
+      "text": "की",
+      "start": 3.55,
+      "end": 3.71
+    },
+    {
+      "id": "c9",
+      "text": "कीमत",
+      "start": 3.71,
+      "end": 4.13
+    },
+    {
+      "id": "c10",
+      "text": "बढ़",
+      "start": 4.13,
+      "end": 4.41
+    },
+    {
+      "id": "c11",
+      "text": "जाती",
+      "start": 4.41,
+      "end": 4.81
+    },
+    {
+      "id": "c12",
+      "text": "है।",
+      "start": 4.81,
+      "end": 5.13
+    },
+    {
+      "id": "c13",
+      "text": "कहानी",
+      "start": 5.69,
+      "end": 6.37
+    },
+    {
+      "id": "c14",
+      "text": "वहीं",
+      "start": 6.37,
+      "end": 6.65
+    },
+    {
+      "id": "c15",
+      "text": "से",
+      "start": 6.65,
+      "end": 6.81
+    },
+    {
+      "id": "c16",
+      "text": "शुरू",
+      "start": 6.81,
+      "end": 7.13
+    },
+    {
+      "id": "c17",
+      "text": "होती",
+      "start": 7.13,
+      "end": 7.47
+    },
+    {
+      "id": "c18",
+      "text": "है,",
+      "start": 7.47,
+      "end": 7.89
+    },
+    {
+      "id": "c19",
+      "text": "जहाँ",
+      "start": 7.89,
+      "end": 8.31
+    },
+    {
+      "id": "c20",
+      "text": "ध्यान",
+      "start": 8.31,
+      "end": 8.61
+    },
+    {
+      "id": "c21",
+      "text": "टिकता",
+      "start": 8.61,
+      "end": 9.01
+    },
+    {
+      "id": "c22",
+      "text": "है।",
+      "start": 9.01,
+      "end": 9.19
+    }
+  ]
+}

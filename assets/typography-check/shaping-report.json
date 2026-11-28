@@ -1,0 +1,142 @@
+{
+  "fontsLoadedCount": 6,
+  "fontsTotalCount": 6,
+  "fonts": [
+    {
+      "family": "Noto Sans Devanagari",
+      "weight": "400",
+      "status": "loaded"
+    },
+    {
+      "family": "Noto Sans Devanagari",
+      "weight": "700",
+      "status": "loaded"
+    },
+    {
+      "family": "Noto Serif Devanagari",
+      "weight": "700",
+      "status": "loaded"
+    },
+    {
+      "family": "Noto Sans Bengali",
+      "weight": "400",
+      "status": "loaded"
+    },
+    {
+      "family": "Noto Sans Bengali",
+      "weight": "700",
+      "status": "loaded"
+    },
+    {
+      "family": "Noto Serif Bengali",
+      "weight": "700",
+      "status": "loaded"
+    }
+  ],
+  "shapingProbes": {
+    "devanagari_kssa_width": 37,
+    "devanagari_ka_ssa_width": 67,
+    "devanagari_ligature_shaped": true,
+    "bengali_kkha_width": 41,
+    "bengali_ka_ssa_width": 65,
+    "bengali_ligature_shaped": true
+  },
+  "elements": [
+    {
+      "id": "hi-sample",
+      "fontFamily": "\"Noto Sans Devanagari\", sans-serif",
+      "fontSize": "38px",
+      "isNFC": true,
+      "hasReplacement": false,
+      "rect": {
+        "x": 154,
+        "y": 376,
+        "width": 700,
+        "height": 106,
+        "right": 854,
+        "bottom": 482
+      },
+      "inSafeZone9x16": true
+    },
+    {
+      "id": "hi-conjuncts",
+      "fontFamily": "\"Noto Serif Devanagari\", serif",
+      "fontSize": "30px",
+      "isNFC": true,
+      "hasReplacement": false,
+      "rect": {
+        "x": 154,
+        "y": 494,
+        "width": 700,
+        "height": 44,
+        "right": 854,
+        "bottom": 538
+      },
+      "inSafeZone9x16": true
+    },
+    {
+      "id": "hi-nfc",
+      "fontFamily": "\"Noto Sans Devanagari\", \"Noto Sans Bengali\", sans-serif",
+      "fontSize": "26px",
+      "isNFC": true,
+      "hasReplacement": false,
+      "rect": {
+        "x": 154,
+        "y": 550,
+        "width": 700,
+        "height": 38,
+        "right": 854,
+        "bottom": 588
+      },
+      "inSafeZone9x16": true
+    },
+    {
+      "id": "bn-sample",
+      "fontFamily": "\"Noto Sans Bengali\", sans-serif",
+      "fontSize": "38px",
+      "isNFC": true,
+      "hasReplacement": false,
+      "rect": {
+        "x": 154,
+        "y": 912,
+        "width": 700,
+        "height": 160,
+        "right": 854,
+        "bottom": 1071
+      },
+      "inSafeZone9x16": true
+    },
+    {
+      "id": "bn-conjuncts",
+      "fontFamily": "\"Noto Serif Bengali\", serif",
+      "fontSize": "30px",
+      "isNFC": true,
+      "hasReplacement": false,
+      "rect": {
+        "x": 154,
+        "y": 1083,
+        "width": 700,
+        "height": 87,
+        "right": 854,
+        "bottom": 1170
+      },
+      "inSafeZone9x16": true
+    },
+    {
+      "id": "bn-nfc",
+      "fontFamily": "\"Noto Sans Devanagari\", \"Noto Sans Bengali\", sans-serif",
+      "fontSize": "26px",
+      "isNFC": true,
+      "hasReplacement": false,
+      "rect": {
+        "x": 154,
+        "y": 1182,
+        "width": 700,
+        "height": 38,
+        "right": 854,
+        "bottom": 1220
+      },
+      "inSafeZone9x16": true
+    }
+  ]
+}

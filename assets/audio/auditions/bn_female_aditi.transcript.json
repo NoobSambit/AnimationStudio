@@ -1,0 +1,329 @@
+{
+  "id": "bn_female",
+  "audio": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_female_aditi.wav",
+  "model": "Systran/faster-whisper-medium",
+  "language": "bn",
+  "initial_prompt_used": true,
+  "detected_language": "bn",
+  "language_probability": 1.0,
+  "audio_duration_sec": 10.437,
+  "transcribe_sec": 4.669,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 10.4,
+      "text": "ভাবন্তু মার শা টুকন দুবলে সিয়ো এক৆ত ওপূনপ আড৊ষু অথীতি যা",
+      "words": [
+        {
+          "id": "w0",
+          "text": "ভাবন্তু",
+          "start": 0.0,
+          "end": 1.26,
+          "probability": 0.519
+        },
+        {
+          "id": "w1",
+          "text": "মার",
+          "start": 1.26,
+          "end": 1.8,
+          "probability": 0.589
+        },
+        {
+          "id": "w2",
+          "text": "শা",
+          "start": 1.8,
+          "end": 2.06,
+          "probability": 0.54
+        },
+        {
+          "id": "w3",
+          "text": "টুকন",
+          "start": 2.06,
+          "end": 2.44,
+          "probability": 0.374
+        },
+        {
+          "id": "w4",
+          "text": "দুবলে",
+          "start": 2.44,
+          "end": 2.6,
+          "probability": 0.463
+        },
+        {
+          "id": "w5",
+          "text": "সিয়ো",
+          "start": 2.6,
+          "end": 2.92,
+          "probability": 0.407
+        },
+        {
+          "id": "w6",
+          "text": "এক৆ত",
+          "start": 2.92,
+          "end": 3.34,
+          "probability": 0.428
+        },
+        {
+          "id": "w7",
+          "text": "ওপূনপ",
+          "start": 3.34,
+          "end": 3.68,
+          "probability": 0.341
+        },
+        {
+          "id": "w8",
+          "text": "আড৊ষু",
+          "start": 3.68,
+          "end": 8.44,
+          "probability": 0.362
+        },
+        {
+          "id": "w9",
+          "text": "অথীতি",
+          "start": 8.44,
+          "end": 9.08,
+          "probability": 0.443
+        },
+        {
+          "id": "w10",
+          "text": "যা",
+          "start": 9.08,
+          "end": 10.4,
+          "probability": 0.585
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w0",
+      "text": "ভাবন্তু",
+      "start": 0.0,
+      "end": 1.26,
+      "probability": 0.519
+    },
+    {
+      "id": "w1",
+      "text": "মার",
+      "start": 1.26,
+      "end": 1.8,
+      "probability": 0.589
+    },
+    {
+      "id": "w2",
+      "text": "শা",
+      "start": 1.8,
+      "end": 2.06,
+      "probability": 0.54
+    },
+    {
+      "id": "w3",
+      "text": "টুকন",
+      "start": 2.06,
+      "end": 2.44,
+      "probability": 0.374
+    },
+    {
+      "id": "w4",
+      "text": "দুবলে",
+      "start": 2.44,
+      "end": 2.6,
+      "probability": 0.463
+    },
+    {
+      "id": "w5",
+      "text": "সিয়ো",
+      "start": 2.6,
+      "end": 2.92,
+      "probability": 0.407
+    },
+    {
+      "id": "w6",
+      "text": "এক৆ত",
+      "start": 2.92,
+      "end": 3.34,
+      "probability": 0.428
+    },
+    {
+      "id": "w7",
+      "text": "ওপূনপ",
+      "start": 3.34,
+      "end": 3.68,
+      "probability": 0.341
+    },
+    {
+      "id": "w8",
+      "text": "আড৊ষু",
+      "start": 3.68,
+      "end": 8.44,
+      "probability": 0.362
+    },
+    {
+      "id": "w9",
+      "text": "অথীতি",
+      "start": 8.44,
+      "end": 9.08,
+      "probability": 0.443
+    },
+    {
+      "id": "w10",
+      "text": "যা",
+      "start": 9.08,
+      "end": 10.4,
+      "probability": 0.585
+    }
+  ],
+  "canonical_words": [
+    {
+      "id": "c0",
+      "text": "ভাবুন",
+      "start": 0.0,
+      "end": 0.477
+    },
+    {
+      "id": "c1",
+      "text": "তো,",
+      "start": 0.477,
+      "end": 0.763
+    },
+    {
+      "id": "c2",
+      "text": "মাত্র",
+      "start": 0.763,
+      "end": 1.24
+    },
+    {
+      "id": "c3",
+      "text": "ষাট",
+      "start": 1.24,
+      "end": 1.527
+    },
+    {
+      "id": "c4",
+      "text": "সেকেন্ডের",
+      "start": 1.527,
+      "end": 2.385
+    },
+    {
+      "id": "c5",
+      "text": "মধ্যে",
+      "start": 2.385,
+      "end": 2.862
+    },
+    {
+      "id": "c6",
+      "text": "একটা",
+      "start": 2.862,
+      "end": 3.244
+    },
+    {
+      "id": "c7",
+      "text": "গোটা",
+      "start": 3.244,
+      "end": 3.626
+    },
+    {
+      "id": "c8",
+      "text": "গল্প",
+      "start": 3.626,
+      "end": 4.007
+    },
+    {
+      "id": "c9",
+      "text": "বলা",
+      "start": 4.007,
+      "end": 4.294
+    },
+    {
+      "id": "c10",
+      "text": "কি",
+      "start": 4.294,
+      "end": 4.484
+    },
+    {
+      "id": "c11",
+      "text": "সত্যিই",
+      "start": 4.484,
+      "end": 5.057
+    },
+    {
+      "id": "c12",
+      "text": "সম্ভব?",
+      "start": 5.057,
+      "end": 5.629
+    },
+    {
+      "id": "c13",
+      "text": "ঠিক",
+      "start": 5.629,
+      "end": 5.916
+    },
+    {
+      "id": "c14",
+      "text": "সেটাই",
+      "start": 5.916,
+      "end": 6.393
+    },
+    {
+      "id": "c15",
+      "text": "হয়,",
+      "start": 6.393,
+      "end": 6.774
+    },
+    {
+      "id": "c16",
+      "text": "যখন",
+      "start": 6.774,
+      "end": 7.061
+    },
+    {
+      "id": "c17",
+      "text": "কথা",
+      "start": 7.061,
+      "end": 7.347
+    },
+    {
+      "id": "c18",
+      "text": "আর",
+      "start": 7.347,
+      "end": 7.538
+    },
+    {
+      "id": "c19",
+      "text": "দৃশ্য",
+      "start": 7.538,
+      "end": 8.015
+    },
+    {
+      "id": "c20",
+      "text": "একসাথে",
+      "start": 8.015,
+      "end": 8.587
+    },
+    {
+      "id": "c21",
+      "text": "মিলে",
+      "start": 8.587,
+      "end": 8.969
+    },
+    {
+      "id": "c22",
+      "text": "গিয়ে",
+      "start": 8.969,
+      "end": 9.446
+    },
+    {
+      "id": "c23",
+      "text": "প্রাণ",
+      "start": 9.446,
+      "end": 9.923
+    },
+    {
+      "id": "c24",
+      "text": "পায়।",
+      "start": 9.923,
+      "end": 10.4
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "model": "ai4bharat/indic-parler-tts",
+  "device": "cpu",
+  "torch_version": "2.15.0+cpu",
+  "num_threads": 16,
+  "model_load_sec": 7.219,
+  "peak_rss_mb": 5677.0,
+  "jobs": [
+    {
+      "id": "hi_male",
+      "language": "hi",
+      "speaker": "Rohit",
+      "text": "क्या आपने कभी सोचा है कि आपकी एक छोटी सी आदत पूरा दिन बदल सकती है? बस सुबह के पहले दस मिनट अपने लिए रखिए, और फर्क खुद देखिए।",
+      "prompt_tokens": 36,
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_male_rohit.wav",
+      "sample_rate": 44100,
+      "audio_duration_sec": 9.81,
+      "generation_sec": 52.149,
+      "real_time_factor": 5.316
+    },
+    {
+      "id": "hi_female",
+      "language": "hi",
+      "speaker": "Divya",
+      "text": "सोचिए, सिर्फ साठ सेकंड में हर एक फ्रेम की कीमत बढ़ जाती है। कहानी वहीं से शुरू होती है, जहाँ ध्यान टिकता है।",
+      "prompt_tokens": 36,
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_female_divya.wav",
+      "sample_rate": 44100,
+      "audio_duration_sec": 9.601,
+      "generation_sec": 47.57,
+      "real_time_factor": 4.955
+    },
+    {
+      "id": "bn_male",
+      "language": "bn",
+      "speaker": "Arjun",
+      "text": "একটা কথা ভেবে দেখেছেন কি, সকালের প্রথম দশ মিনিট কীভাবে আপনার পুরো দিনটাকে বদলে দিতে পারে? শান্ত হয়ে একটু শুনুন, আসল পার্থক্যটা ঠিক এখানেই।",
+      "prompt_tokens": 40,
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_male_arjun.wav",
+      "sample_rate": 44100,
+      "audio_duration_sec": 10.403,
+      "generation_sec": 42.338,
+      "real_time_factor": 4.07
+    },
+    {
+      "id": "bn_female",
+      "language": "bn",
+      "speaker": "Aditi",
+      "text": "ভাবুন তো, মাত্র ষাট সেকেন্ডের মধ্যে একটা গোটা গল্প বলা কি সত্যিই সম্ভব? ঠিক সেটাই হয়, যখন কথা আর দৃশ্য একসাথে মিলে গিয়ে প্রাণ পায়।",
+      "prompt_tokens": 38,
+      "out": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_female_aditi.wav",
+      "sample_rate": 44100,
+      "audio_duration_sec": 10.437,
+      "generation_sec": 52.504,
+      "real_time_factor": 5.03
+    }
+  ]
+}

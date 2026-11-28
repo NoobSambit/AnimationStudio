@@ -1,0 +1,289 @@
+{
+  "id": "bn_male",
+  "audio": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_male_arjun.wav",
+  "model": "Systran/faster-whisper-medium",
+  "language": "bn",
+  "initial_prompt_used": true,
+  "detected_language": "bn",
+  "language_probability": 1.0,
+  "audio_duration_sec": 10.403,
+  "transcribe_sec": 3.945,
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 2.32,
+      "text": "একটা কুনেস্লো দিখায আশার পুরা,",
+      "words": [
+        {
+          "id": "w0",
+          "text": "একটা",
+          "start": 0.0,
+          "end": 0.58,
+          "probability": 0.552
+        },
+        {
+          "id": "w1",
+          "text": "কুনেস্লো",
+          "start": 0.58,
+          "end": 1.22,
+          "probability": 0.436
+        },
+        {
+          "id": "w2",
+          "text": "দিখায",
+          "start": 1.22,
+          "end": 1.64,
+          "probability": 0.506
+        },
+        {
+          "id": "w3",
+          "text": "আশার",
+          "start": 1.64,
+          "end": 2.32,
+          "probability": 0.437
+        },
+        {
+          "id": "w4",
+          "text": "পুরা,",
+          "start": 2.32,
+          "end": 2.32,
+          "probability": 0.409
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 2.32,
+      "end": 10.38,
+      "text": "সাकाলি উতু ডা",
+      "words": [
+        {
+          "id": "w5",
+          "text": "সাकाলি",
+          "start": 2.32,
+          "end": 2.84,
+          "probability": 0.504
+        },
+        {
+          "id": "w6",
+          "text": "উতু",
+          "start": 2.84,
+          "end": 10.38,
+          "probability": 0.463
+        },
+        {
+          "id": "w7",
+          "text": "ডা",
+          "start": 10.38,
+          "end": 10.38,
+          "probability": 0.527
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "id": "w0",
+      "text": "একটা",
+      "start": 0.0,
+      "end": 0.58,
+      "probability": 0.552
+    },
+    {
+      "id": "w1",
+      "text": "কুনেস্লো",
+      "start": 0.58,
+      "end": 1.22,
+      "probability": 0.436
+    },
+    {
+      "id": "w2",
+      "text": "দিখায",
+      "start": 1.22,
+      "end": 1.64,
+      "probability": 0.506
+    },
+    {
+      "id": "w3",
+      "text": "আশার",
+      "start": 1.64,
+      "end": 2.32,
+      "probability": 0.437
+    },
+    {
+      "id": "w4",
+      "text": "পুরা,",
+      "start": 2.32,
+      "end": 2.32,
+      "probability": 0.409
+    },
+    {
+      "id": "w5",
+      "text": "সাकाলি",
+      "start": 2.32,
+      "end": 2.84,
+      "probability": 0.504
+    },
+    {
+      "id": "w6",
+      "text": "উতু",
+      "start": 2.84,
+      "end": 10.38,
+      "probability": 0.463
+    },
+    {
+      "id": "w7",
+      "text": "ডা",
+      "start": 10.38,
+      "end": 10.38,
+      "probability": 0.527
+    }
+  ],
+  "canonical_words": [
+    {
+      "id": "c0",
+      "text": "একটা",
+      "start": 0.0,
+      "end": 0.358
+    },
+    {
+      "id": "c1",
+      "text": "কথা",
+      "start": 0.358,
+      "end": 0.626
+    },
+    {
+      "id": "c2",
+      "text": "ভেবে",
+      "start": 0.626,
+      "end": 0.984
+    },
+    {
+      "id": "c3",
+      "text": "দেখেছেন",
+      "start": 0.984,
+      "end": 1.611
+    },
+    {
+      "id": "c4",
+      "text": "কি,",
+      "start": 1.611,
+      "end": 1.879
+    },
+    {
+      "id": "c5",
+      "text": "সকালের",
+      "start": 1.879,
+      "end": 2.416
+    },
+    {
+      "id": "c6",
+      "text": "প্রথম",
+      "start": 2.416,
+      "end": 2.863
+    },
+    {
+      "id": "c7",
+      "text": "দশ",
+      "start": 2.863,
+      "end": 3.042
+    },
+    {
+      "id": "c8",
+      "text": "মিনিট",
+      "start": 3.042,
+      "end": 3.49
+    },
+    {
+      "id": "c9",
+      "text": "কীভাবে",
+      "start": 3.49,
+      "end": 4.027
+    },
+    {
+      "id": "c10",
+      "text": "আপনার",
+      "start": 4.027,
+      "end": 4.474
+    },
+    {
+      "id": "c11",
+      "text": "পুরো",
+      "start": 4.474,
+      "end": 4.832
+    },
+    {
+      "id": "c12",
+      "text": "দিনটাকে",
+      "start": 4.832,
+      "end": 5.458
+    },
+    {
+      "id": "c13",
+      "text": "বদলে",
+      "start": 5.458,
+      "end": 5.816
+    },
+    {
+      "id": "c14",
+      "text": "দিতে",
+      "start": 5.816,
+      "end": 6.174
+    },
+    {
+      "id": "c15",
+      "text": "পারে?",
+      "start": 6.174,
+      "end": 6.622
+    },
+    {
+      "id": "c16",
+      "text": "শান্ত",
+      "start": 6.622,
+      "end": 7.069
+    },
+    {
+      "id": "c17",
+      "text": "হয়ে",
+      "start": 7.069,
+      "end": 7.427
+    },
+    {
+      "id": "c18",
+      "text": "একটু",
+      "start": 7.427,
+      "end": 7.785
+    },
+    {
+      "id": "c19",
+      "text": "শুনুন,",
+      "start": 7.785,
+      "end": 8.322
+    },
+    {
+      "id": "c20",
+      "text": "আসল",
+      "start": 8.322,
+      "end": 8.59
+    },
+    {
+      "id": "c21",
+      "text": "পার্থক্যটা",
+      "start": 8.59,
+      "end": 9.485
+    },
+    {
+      "id": "c22",
+      "text": "ঠিক",
+      "start": 9.485,
+      "end": 9.754
+    },
+    {
+      "id": "c23",
+      "text": "এখানেই।",
+      "start": 9.754,
+      "end": 10.38
+    }
+  ]
+}

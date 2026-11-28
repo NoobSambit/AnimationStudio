@@ -1,0 +1,44 @@
+{
+  "model": "Systran/faster-whisper-medium",
+  "compute_type": "int8",
+  "cpu_threads": 8,
+  "model_load_sec": 1.733,
+  "jobs": [
+    {
+      "id": "hi_male",
+      "audio_duration_sec": 9.81,
+      "transcribe_sec": 5.099,
+      "word_count": 30,
+      "srt": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_male_rohit.srt",
+      "json": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_male_rohit.transcript.json",
+      "text": "क्या आपने कभी सोचा है कि आंकी एक छोटी सी आतर्थ पूरा दिन बदल सकती हैं? बस सुबह के पहले 10 मिनट अपणे लिए रखीए, और फरक खुत दे कीई."
+    },
+    {
+      "id": "hi_female",
+      "audio_duration_sec": 9.601,
+      "transcribe_sec": 3.947,
+      "word_count": 23,
+      "srt": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_female_divya.srt",
+      "json": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_female_divya.transcript.json",
+      "text": "सोची शिर्फ साट सेकिन में हर एक फ्रेम की कीमत बढ़ जाती है कहानी वही से शुरू हुती ए जहां ध्यान तिकता है"
+    },
+    {
+      "id": "bn_male",
+      "audio_duration_sec": 10.403,
+      "transcribe_sec": 3.945,
+      "word_count": 8,
+      "srt": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_male_arjun.srt",
+      "json": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_male_arjun.transcript.json",
+      "text": "একটা কুনেস্লো দিখায আশার পুরা, সাकाলি উতু ডা"
+    },
+    {
+      "id": "bn_female",
+      "audio_duration_sec": 10.437,
+      "transcribe_sec": 4.669,
+      "word_count": 11,
+      "srt": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_female_aditi.srt",
+      "json": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_female_aditi.transcript.json",
+      "text": "ভাবন্তু মার শা টুকন দুবলে সিয়ো এক৆ত ওপূনপ আড৊ষু অথীতি যা"
+    }
+  ]
+}

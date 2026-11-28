@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+    <title>Indic Unicode Shaping & Typography Verification (9:16)</title>
+    <style>
+      @font-face {
+        font-family: "Noto Sans Devanagari";
+        src: url("../fonts/NotoSansDevanagari-Regular.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Noto Sans Devanagari";
+        src: url("../fonts/NotoSansDevanagari-Bold.ttf") format("truetype");
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Noto Serif Devanagari";
+        src: url("../fonts/NotoSerifDevanagari-Bold.ttf") format("truetype");
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Noto Sans Bengali";
+        src: url("../fonts/NotoSansBengali-Regular.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Noto Sans Bengali";
+        src: url("../fonts/NotoSansBengali-Bold.ttf") format("truetype");
+        font-weight: 700;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Noto Serif Bengali";
+        src: url("../fonts/NotoSerifBengali-Bold.ttf") format("truetype");
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        width: 1080px;
+        height: 1920px;
+        background: #0d1017;
+        color: #f4f6fb;
+        padding: 288px 192px 672px 120px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        font-family: "Noto Sans Devanagari", "Noto Sans Bengali", sans-serif;
+      }
+      .card {
+        background: #161b26;
+        border: 2px solid #2b3448;
+        border-radius: 20px;
+        padding: 26px 32px;
+      }
+      .label {
+        font-family: monospace;
+        font-size: 18px;
+        color: #7ee787;
+        margin-bottom: 12px;
+        letter-spacing: 0.03em;
+        text-transform: uppercase;
+      }
+      .hi-sans {
+        font-family: "Noto Sans Devanagari", sans-serif;
+        font-size: 38px;
+        font-weight: 700;
+        line-height: 1.4;
+      }
+      .hi-serif {
+        font-family: "Noto Serif Devanagari", serif;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1.45;
+        color: #c9d4ea;
+        margin-top: 12px;
+      }
+      .bn-sans {
+        font-family: "Noto Sans Bengali", sans-serif;
+        font-size: 38px;
+        font-weight: 700;
+        line-height: 1.4;
+      }
+      .bn-serif {
+        font-family: "Noto Serif Bengali", serif;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1.45;
+        color: #c9d4ea;
+        margin-top: 12px;
+      }
+      .probe-row {
+        margin-top: 12px;
+        font-size: 26px;
+        line-height: 1.45;
+        color: #ffd166;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="card" id="devanagari-card" lang="hi">
+      <div class="label">Devanagari · Noto Sans &amp; Serif · Conjuncts / Reph / Chandrabindu</div>
+      <div class="hi-sans" id="hi-sample">
+        क्या आपकी छोटी सी आदत पूरा दिन बदल सकती है? ध्यान, शक्ति, प्रकृति, श्रृंगार।
+      </div>
+      <div class="hi-serif" id="hi-conjuncts">
+        संयुक्ताक्षर: क्ष त्र ज्ञ श्र द्य त्त क्र प्र ध्य ह्म र्व आँख चाँद हँसी।
+      </div>
+      <div class="probe-row" id="hi-nfc">अं आ इ ई उ ऊ ऋ ए ऐ ओ औ क् + ष = क्ष · र + ् + म = र्म</div>
+    </section>
+
+    <section class="card" id="bengali-card" lang="bn">
+      <div class="label">Bengali · Noto Sans &amp; Serif · Juktakkhor / Hasanta / Chandrabindu</div>
+      <div class="bn-sans" id="bn-sample">
+        সকালের প্রথম দশ মিনিট কীভাবে পুরো দিনটাকে বদলে দিতে পারে? লক্ষ্য, শক্তি, প্রজ্ঞা।
+      </div>
+      <div class="bn-serif" id="bn-conjuncts">
+        যুক্তাক্ষর: ক্ষ জ্ঞ ত্ত দ্ধ ন্ত স্ট হ্ম র্ক শ্র্য চাঁদ বাঁশি হাঁসি ঐ ঔ ৎ ং ঃ ঁ।
+      </div>
+      <div class="probe-row" id="bn-nfc">স্বরবর্ণ ও ফলা: য-ফলা (ক্য), র-ফলা (প্র), ব-ফলা (স্ব), রেফ (র্ম)</div>
+    </section>
+  </body>
+</html>

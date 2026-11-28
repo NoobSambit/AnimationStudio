@@ -1,0 +1,34 @@
+[
+  {
+    "id": "hi_male",
+    "audio": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_male_rohit.wav",
+    "language": "hi",
+    "initial_prompt": null,
+    "reference_text": "क्या आपने कभी सोचा है कि आपकी एक छोटी सी आदत पूरा दिन बदल सकती है? बस सुबह के पहले दस मिनट अपने लिए रखिए, और फर्क खुद देखिए।",
+    "out_dir": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions"
+  },
+  {
+    "id": "hi_female",
+    "audio": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/hi_female_divya.wav",
+    "language": "hi",
+    "initial_prompt": null,
+    "reference_text": "सोचिए, सिर्फ साठ सेकंड में हर एक फ्रेम की कीमत बढ़ जाती है। कहानी वहीं से शुरू होती है, जहाँ ध्यान टिकता है।",
+    "out_dir": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions"
+  },
+  {
+    "id": "bn_male",
+    "audio": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_male_arjun.wav",
+    "language": "bn",
+    "initial_prompt": "একটি সুন্দর বাংলা গল্প শুনুন।",
+    "reference_text": "একটা কথা ভেবে দেখেছেন কি, সকালের প্রথম দশ মিনিট কীভাবে আপনার পুরো দিনটাকে বদলে দিতে পারে? শান্ত হয়ে একটু শুনুন, আসল পার্থক্যটা ঠিক এখানেই।",
+    "out_dir": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions"
+  },
+  {
+    "id": "bn_female",
+    "audio": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions/bn_female_aditi.wav",
+    "language": "bn",
+    "initial_prompt": "একটি সুন্দর বাংলা গল্প শুনুন।",
+    "reference_text": "ভাবুন তো, মাত্র ষাট সেকেন্ডের মধ্যে একটা গোটা গল্প বলা কি সত্যিই সম্ভব? ঠিক সেটাই হয়, যখন কথা আর দৃশ্য একসাথে মিলে গিয়ে প্রাণ পায়।",
+    "out_dir": "/home/noobsambit/Projects/AnimationStudio/assets/audio/auditions"
+  }
+]
